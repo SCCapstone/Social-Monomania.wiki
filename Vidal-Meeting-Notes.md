@@ -2,7 +2,11 @@
 
 email: Have not been able to meet client who is out of town. Will only turn in Personas for M4. 
 
-Me
+Brian:
+
+> All:  Let me make sure I hit send to this email this morning as I do not see it in my sent folder.
+
+Me:
 
 > Great! Thanks!
 
