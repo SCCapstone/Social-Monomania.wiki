@@ -2,6 +2,30 @@
 
 email: Have not been able to meet client who is out of town. Will only turn in Personas for M4. 
 
+Me
+
+> Great! Thanks!
+
+> They will be setting a time to meet with you soon.
+
+On Sep 12, 2017, at 5:46 PM, MIHALIK, BRIAN <BMIHALIK@hrsm.sc.edu> wrote:
+
+> All: I responded to all in an email this morning regarding my availability and identified my schedule this week.  The student team asked for a meeting yesterday but we were closed.  I was at a conference for one week and returned Sunday afternoon.
+
+> Regards, Brian
+
+From: VIDAL, JOSE 
+Sent: Tuesday, September 12, 2017 4:51 PM
+
+> Hi Brian,
+
+> The Capstone team of students that will be building your app has been trying to contact you and apparently you are out of town, maybe for a while?
+
+> If you are going to be out for a while, can you email them a short descriptions of the features you want the app to have? or, maybe you can schedule a call or video conference with them?
+
+> Thanks!
+> Jose
+
 ### Members
 
 - Zeng Dong [@DarkHeromagic](http://github.com/DarkHeromagic)
