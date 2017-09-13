@@ -4,6 +4,8 @@ email: Have not been able to meet client who is out of town. Will only turn in P
 
 Brian:
 
+> All:  I just confirmed that my email I sent this morning was still sitting in my outbox.  Apologies.
+
 > All:  Let me make sure I hit send to this email this morning as I do not see it in my sent folder.
 
 Me:
