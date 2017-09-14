@@ -3,9 +3,13 @@ The USC International Center for Event Research and Education housed in the Coll
 This will be a web application.
 
 Brian J. Mihalik, Ed.D., William McFall “Mac” Pearce Professor
+***
 Director, International Center for Event Research & Education
+***
 Office: Carolina Coliseum, Room 1018
+***
 Phone: 803-777-0146
+***
 Email: bmihalik@hrsm.sc.edu
 
 Mihalik, Linda L 
