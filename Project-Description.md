@@ -2,12 +2,23 @@ The USC International Center for Event Research and Education housed in the Coll
 
 This will be a web application.
 
-Brian J. Mihalik, Ed.D., William McFall “Mac” Pearce Professor 
+Brian J. Mihalik, Ed.D., William McFall “Mac” Pearce Professor
 Director, International Center for Event Research & Education
-Former Dean with a joint appointment: 
-School of Hotel, Restaurant & Tourism Management 
-Department of Sport & Entertainment Management 
-College of Hospitality, Retail & Sport Management
-Carolina Coliseum, Room 1018
-Office: 803-777-0146
-Email: bmihalik@hrsm.sc.edu 
+Office: Carolina Coliseum, Room 1018
+Phone: 803-777-0146
+Email: bmihalik@hrsm.sc.edu
+
+Mihalik, Linda L 
+OFC Of Chief Info Officer
+Office: Admin Annex Acad 322
+Phone: (803) 777-9702 
+Email: mihalikl@mailbox.sc.edu 
+
+Doug Cogdell, M.S.
+Director of Information Technology Services / Administration
+College of Hospitality, Retail and Sport Management
+Office:	Carolina Coliseum, Room 408-E
+Phone:	803-777-7070
+Fax:	803-777-6427
+E-mail:	cogdell@mailbox.sc.edu
+
