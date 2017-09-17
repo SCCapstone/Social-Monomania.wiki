@@ -1,4 +1,5 @@
 **Sept. 17th**
+
 Watched lectures on Design, Architecture, and Web Applications
 
 **Sept. 7th**
