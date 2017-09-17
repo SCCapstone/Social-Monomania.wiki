@@ -1,5 +1,4 @@
-[insert image here]
-
+[[/images/amber-sweet.jpg]]
 Amber Sweet is a staff-intern for USC Outreach programs, specifically towards the means of organizing and facilitating community events that help foster better relations and lifestyles of those involved. She has been a part of USC's community for several years now, in addition to attending the university herself and receiving a Bachelors in communications! 
 
 Living with her husband Ron and daughter, Tiffany, Amber feels it's necessary to help form close relationships with the ones you love; re-connecting and establishing these bonds to local participants is very important to her, and she would like to find a better way to do so. 
