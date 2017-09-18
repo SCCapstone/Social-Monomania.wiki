@@ -1,3 +1,16 @@
+### Sep 18, 2017
+
+Will be meeting client tomorrow.
+
+Webapp that searches for info across other social media platforms. Will find out more later.
+
+Watch [lectures](https://cse.sc.edu/capstone/lecture/web-application-development)
+
+For next meeting:
+
+- Meet with client. Rough designs.
+- Choose web framework, start learning.
+
 ### Sep 12, 2017
 
 email: Have not been able to meet client who is out of town. Will only turn in Personas for M4. 
