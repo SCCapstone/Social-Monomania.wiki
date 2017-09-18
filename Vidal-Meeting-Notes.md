@@ -4,7 +4,7 @@ Will be meeting client tomorrow.
 
 Webapp that searches for info across other social media platforms. Will find out more later.
 
-Watch [web development lectures](https://cse.sc.edu/capstone/lecture/web-application-development).
+Watch [web development lectures](https://cse.sc.edu/capstone/lecture/web-application-development). Note that in that page I list the frameworks I recommend.
 
 For next meeting:
 
