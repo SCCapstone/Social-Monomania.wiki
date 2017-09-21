@@ -51,3 +51,4 @@ Sent: Tuesday, September 12, 2017 4:51 PM
 - Logan Heckle [@Lheckle](http://github.com/Lheckle)
 - Mallory Baskin [@malBaskin](http://github.com/malBaskin)
 - Philip Schmalfuss [@phileepae](http://github.com/phileepae)
+- Powell Fendley [@Sorrento110](http://github.com/Sorrento110)
