@@ -4,7 +4,10 @@ Each tailors to a different type of user while maintaining core app functionalit
 
 ***
 
-### Design One
+### Design One:  
+
+An iGoogle-esque, movable "tools" page for search criteria that dynamically expand upon clicks and submenus that drop down on the sidebar to toggle them through javascript. Customization and ease-of-access for familiarity are key focuses due to the audience of this particular app being primarily technologically impaired towards certain ends. Thus, usability is key.
+
 ![1](https://user-images.githubusercontent.com/28924219/30713881-cd8c2ae2-9ede-11e7-976e-2135dd6fa8ee.jpg)
 
 ![2](https://user-images.githubusercontent.com/28924219/30713921-e4b4483a-9ede-11e7-9c4b-10b175515cfd.jpg)
