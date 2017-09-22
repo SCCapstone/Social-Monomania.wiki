@@ -25,7 +25,7 @@ This design takes on a minimalist approach.  With nothing more than a greeting, 
 
 Example: User searches initially for "South Carolina State Fair" and there is a word cloud displaying (Corn Dogs) (Music) (Pig Race) (Prizes) (etc.).  If the user clicks the Corn Dog word, a new search will be performed which looks for "South Carolina State Fair + Corn Dogs", which will lead to a more specified version of the visual data.
 
-![Minimalist](https://user-images.githubusercontent.com/31394858/30723949-869c353a-9f08-11e7-9a2c-b44fa6ccb44a.JPG)
+![Minimalist](https://user-images.githubusercontent.com/31394858/30723992-df5b8374-9f08-11e7-9a5f-84708b685fe5.JPG)
 
 I believe this version of the user interface keeps things simple, so all age groups can use it, while being visually appealing.  If users want more functionality, it's found in the Advanced Function, and even more information can be obtained from the report.
 
