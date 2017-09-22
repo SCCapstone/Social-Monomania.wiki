@@ -3,3 +3,6 @@ Met with all members of the group in the library on Thursday.  Here we became ac
 
 ### September 17th, 2017
 Completed Persona #3 (Dr. Peter Politico).  Reviewed recommended videos Dr. Vidal posted about personas.  Our group emailed Dr. Vidal concerning not being able to meet with our client before milestone due date.  Meeting with client is set for Tuesday at 1:30pm.  Meeting with Dr. Vidal is Monday at 10am.
+
+### September 21st, 2017
+Completed Rough Draft #2 visualization.  Met with Brian and Linda Mihalik (clients) to review what they wanted to see in the project and check capabilities of us.  Tentatively planning to meet back with them in 2 weeks somewhere in Swearingen.
