@@ -40,6 +40,8 @@ The login page will again have the standard menu options at the top and a paragr
 
 Once clicking the "Begin New Search" button from the home page, users will be taken to a search walkthrough page where there is a tabbed questionnaire. The tabs on the side are clickable if they wish to traverse that way as well as each tab having buttons at the bottom to move forward and back through the tabs. The tabs are each focused on questions that can further refine a user's search to make the results more accurate. The first will ask for Keywords which can be entered into fields. Most of the other tabs will have checkboxes instead of allowing open input. At the end of the last tab, there will be an additional button at the bottom beside the back button and greyed out next button which will allow users to submit their search criteria. 
 
+![roughDesign3](https://github.com/SCCapstone/Social-Monomania/files/1326688/RoughDesigns490.pdf)
+
 This design is meant to use extreme simplicity and specific questions to better understand exactly what the user is attempting to find.The main focus is on refining the user's search to as narrow a field as possible in order to make results more accurate without confusing the user by requiring them to figure out how to narrow their search through a standard use search bar. 
 ***
 ### Design Four
