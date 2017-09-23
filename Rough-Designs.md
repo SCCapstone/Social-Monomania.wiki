@@ -36,11 +36,17 @@ This design is meant to carefully walk users through starting a new search and p
 
 The home page has the standard menu options along the top that will be present on all pages. Then it has an explanation of what the web app does and how it will walk you through the process. Finally in the center of the page is a big "Begin new search" button meant to draw the user's eye and be the obvious place to start.
 
+![home3](https://user-images.githubusercontent.com/13243943/30775493-d3abc1c8-a062-11e7-9949-4f7ffd63863d.JPG)
+
 The login page will again have the standard menu options at the top and a paragraph explaining the advantages to having a registered account on this site, such as saved searches and more export functions for the results. Then it will basically be split down the middle vertically with half of the page devoted to those who already have an existing account, and the other for those who wish to create one. There are forms for each type of visitor and submit buttons at the end of each.
+
+![login3](https://user-images.githubusercontent.com/13243943/30775496-d3c021f4-a062-11e7-8f76-d15725bc1921.JPG)
 
 Once clicking the "Begin New Search" button from the home page, users will be taken to a search walkthrough page where there is a tabbed questionnaire. The tabs on the side are clickable if they wish to traverse that way as well as each tab having buttons at the bottom to move forward and back through the tabs. The tabs are each focused on questions that can further refine a user's search to make the results more accurate. The first will ask for Keywords which can be entered into fields. Most of the other tabs will have checkboxes instead of allowing open input. At the end of the last tab, there will be an additional button at the bottom beside the back button and greyed out next button which will allow users to submit their search criteria. 
 
-![roughDesign3](https://github.com/SCCapstone/Social-Monomania/files/1326688/RoughDesigns490.pdf)
+![search3](https://user-images.githubusercontent.com/13243943/30775495-d3bc8d3c-a062-11e7-91dc-e03d43fa030b.JPG)
+
+![](https://user-images.githubusercontent.com/13243943/30775494-d3baec16-a062-11e7-866c-ddf996c19c01.JPG)
 
 This design is meant to use extreme simplicity and specific questions to better understand exactly what the user is attempting to find.The main focus is on refining the user's search to as narrow a field as possible in order to make results more accurate without confusing the user by requiring them to figure out how to narrow their search through a standard use search bar. 
 ***
