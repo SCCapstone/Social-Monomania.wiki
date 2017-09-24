@@ -54,3 +54,7 @@ This design is meant to use extreme simplicity and specific questions to better 
 
 ***
 ### Design Five
+
+My design's focus is on cutting out work for the majority of users.  It has the traditional "search" bar, login, and related searches tab that populates once you make a search.  However, underneath the search bar is a "popular searches" section that shows the top 6 keyword searches made for the last (day/week) and shows the three top links that are clicked once that search is executed.  This saves work for the majority of users as they will be looking to make searches dealing with popular events, which will most likely appear in the popular searches.
+
+![Frontpage1](https://i.imgur.com/TCNrQ7H.jpg)
