@@ -1,13 +1,17 @@
-## Sept. 22, 2017
+## Sept. 22, 2017 (Week 4)
 
 Met with clients, Brian and Linda Mihalik, on Tuesday to discuss overall vision for application; notes have been included in OneNote Notebook, which has a read-only link (https://1drv.ms/u/s!AkdDhWNrX_gV0V8XF_qLiBRAw5HL). Following the ideas and trends that were given, I completed a first rough design and put it on the Wiki, in addition to assigning the rest of the members their own rough design as well (Charles was given two, via a randomizer online, where he has to have one of the pages have more than one design with same functionality). Re-invited everyone to the Gitter, so we can have a centralized place to talk since our newest member, Powell, does not have iMessage. Reviewed all of the previous video lectures (they were watched in previous weeks, but not really reported since we were required to watch them anyways and it seemed redundant to include that) and watched the Web-Application lectures to better understand how to start this application. Our team will meet this coming Monday and discuss research tactics and starting points; things to consider are: HTTPS and SSL certifications for account access, development platforms (javascript, python, etc.), back-end handling of data analysis, data retrieval (social media API calls), etc. Additionally, we need to schedule a follow-up meeting with our clients in 2 weeks, to show them our rough / final drafts and the information we've gathered after these initial stages.
 
-## Sept. 16th, 2017
+Edit: Created Side-bar for better management and cleaned up repo logs, issues, and wiki content formats; this week's milestone is completed, and we'll establish assignments early at tomorrow's meeting to focus on our final designs and application development.
+
+## Sept. 16th, 2017 (Week 3)
 
 Established a time for client meeting via email, which was set to be next Tuesday, Sept. 19th at 1:30PM. Scheduled weekly tasks out as issues on GitHub, and will be finishing up my own Persona for Milestone 4, which is due tomorrow at 11:59pm. Additionally, I'll send out a reminder via the iMessage group for everyone to do their personal weekly logs, because as of the time of this post the other ones aren't updated. Next week is our first meeting with Vidal on the 18th at 10:00am, and we will begin Rough Draft Designs of our application as well as the necessary tools for developing it. Research should be intermittent as well for web development lectures and related information.
 
-## Sept. 8th, 2017 
+## Sept. 8th, 2017 (Week 2)
 
 Participated in Friday's meeting at 2:30pm and took minutes; organized the roles and facilitated discussion of overall group guidelines, conflict resolution, and how the project in general will be handled. Distributed contact information, formed iMessage group, and e-mailed link to OneNote Notebook for minutes. All future notes and distributed details will be here, and the link is online, read-only: https://1drv.ms/u/s!AkdDhWNrX_gV0V8XF_qLiBRAw5HL .
 
 Lastly, I e-mailed the client to initiate a meeting to better understand their vision, and created my first log (as seen here); I will add all of the Milestone markers to the GitHub repository later today as well.
+
+*Week 0 + 1 were preliminary setup requirements for my GitHub account and e-mailing with members to coordinate a meeting time*
