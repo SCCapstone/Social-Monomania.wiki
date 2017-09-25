@@ -53,6 +53,31 @@ This design is meant to use extreme simplicity and specific questions to better 
 ### Design Four
 
 
+![](http://i63.tinypic.com/6ifio7.png)
+
+
+My Design is to focus on the communication between users. This page will allow users to exchange imparting of information or news. Each as, they can post their opinions on related topics. All of this users are able to view others logs and all logs will be public once you post it. 
+
+
+![](http://i65.tinypic.com/2vanhub.png)
+
+This the home page after the user has login to the system. They can check the checkbox of type of data such as ,text,image,video to be the return results. 
+
+![](http://i63.tinypic.com/rsvcd4.png)
+
+
+Introduction of this website and a basic user manual.
+
+![](http://i66.tinypic.com/wrf891.png)
+
+
+Basic Contact information for this website.
+
+
+![](http://i64.tinypic.com/2qx7vok.png)
+
+
+User login, log out and creating accounts page.
 
 ***
 ### Design Five
