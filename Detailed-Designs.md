@@ -3,4 +3,4 @@ Contact Us Page
 ![ContactUs](https://user-images.githubusercontent.com/13243943/30995986-8385efb6-a48b-11e7-9fdc-6e3cb1dd3984.png)
 
 FAQ/About Page
-![AboutPage](https://user-images.githubusercontent.com/13243943/30995988-85a782f0-a48b-11e7-81c7-01f6e49d657e.png)
+![AboutPage](https://user-images.githubusercontent.com/13243943/30996103-290742a0-a48c-11e7-8ca7-66acf4cfbb13.png)
