@@ -1,6 +1,8 @@
-# September,22nd, 2017
+# September,30,2017 (Week Four)
+
+# September,22nd, 2017 (Week Three)
 Nothing
-# September 15th, 2017
+# September 15th, 2017 (Week Two)
 I have updated one of the persona
-# September 8th, 2017
+# September 8th, 2017 (Week One)
 I have been the team on September 8th, 2017. We were just trying to become familiar with each other, and discusses how should we work on the project. 
