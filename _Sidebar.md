@@ -14,3 +14,4 @@
      * [#1](https://github.com/SCCapstone/Social-Monomania/wiki/Persona-%231)   [#2](https://github.com/SCCapstone/Social-Monomania/wiki/Persona-%232)   [#3](https://github.com/SCCapstone/Social-Monomania/wiki/Persona-%233)
 * [Project Description](https://github.com/SCCapstone/Social-Monomania/wiki/Project-Description)
 * [Rough Drafts](https://github.com/SCCapstone/Social-Monomania/wiki/Rough-Designs)
+* [Detailed Designs](https://github.com/SCCapstone/Social-Monomania/wiki/Detailed-Designs)
