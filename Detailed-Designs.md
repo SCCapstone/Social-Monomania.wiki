@@ -24,6 +24,9 @@ Account setting page leads to three other pages : Login, Sign up, Accout Setting
 ![](http://i67.tinypic.com/1671j05.png)
 
 Logo to be used:
+
 ![sm-logo](https://user-images.githubusercontent.com/31394858/31058919-31a663ec-a6ca-11e7-92eb-ede50984ce47.png)
+
 Image to be used on front page:
+
 ![suckedinps_final](https://user-images.githubusercontent.com/31394858/31058921-41b19b80-a6ca-11e7-9bde-180a8263d823.png)
