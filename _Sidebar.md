@@ -1,4 +1,4 @@
-![sm-logo](https://user-images.githubusercontent.com/31394858/31032882-deb803d8-a52b-11e7-9914-b89a30ac2b40.png)
+![sm-logo](https://user-images.githubusercontent.com/31394858/31059394-6c76ec58-a6cf-11e7-90a1-b234873a0a34.png)
 # Social Monomania
 
 * [Home](https://github.com/SCCapstone/Social-Monomania/wiki)
