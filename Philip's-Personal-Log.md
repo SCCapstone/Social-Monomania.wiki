@@ -10,6 +10,9 @@ Completed Rough Draft #2 visualization.  Met with Brian and Linda Mihalik (clien
 ### October 1st, 2017
 Completed logo design as well as graphic to go on front page.  Researched Facebook, Twitter, Instagram API on pulling information from sites.
 Helpful links:
+
 **Facebook**: https://medium.com/towards-data-science/how-to-use-facebook-graph-api-and-extract-data-using-python-1839e19d6999
+
 **Twitter**: http://adilmoujahid.com/posts/2014/07/twitter-analytics/
+
 **Instagram**: https://www.instagram.com/developer/endpoints/
