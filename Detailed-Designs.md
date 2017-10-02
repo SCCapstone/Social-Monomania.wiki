@@ -41,6 +41,8 @@ This page is only necessary if we decide login is required to use the site.
 The home page where a logged in user will land and the main page for the search bar.
 ![homepage](https://user-images.githubusercontent.com/8882910/31061318-f29b0bd4-a6ed-11e7-9bce-da9e273c470b.png)
 
+
+(Note: Logout button should be next to Account button for all pages as well)
 ## Search Results:
 This page contains multiple results, as well as selectors, for reviewing result criteria; data can be saved, manipulated, and filtered into graph creation upon immediate access. It can also be "exported" to the client computer by a data formatting system (TBD, but probably XML or a standardized set). Data can NOT be imported, as the specifics of each dataset imported would have to be checked; this also opens up security risks by allowing the user to upload, which is another reason this is not an option. Data also cannot be shared via the website.
 
@@ -52,7 +54,7 @@ Previous Searches (up to 10) are saved in the "Saved Results" tab automatically;
 
 ![search_results](https://github.com/SCCapstone/Social-Monomania/blob/master/Results.png)
 
-##Graph Data:
+## Graph Data:
 
 This page allows you to manipulate the data in a multitude of facets; the most recent search is automatically selected, but it can be de-selected(it should be a check box I realize, instead of a radio button). Firstly, you can select from multiple graphs here; these are not tentative, but were, in my opinion, the best available options without being excessive.
 
