@@ -1,3 +1,18 @@
+### Oct 2, 2017
+
+Did not attend:
+- Powell Fendley [@Sorrento110](http://github.com/Sorrento110)
+
+Met with client.
+
+Will use Django+mysql for backend. 
+
+You need to narrow down the requirements list. 
+
+For next meeting:
+- Everyone must learn Django.
+- Requirements: 
+
 ### Sep 18, 2017
 
 Will be meeting client tomorrow.
