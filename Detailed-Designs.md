@@ -30,3 +30,13 @@ Logo to be used:
 Image to be used on front page:
 
 ![suckedinps_final](https://user-images.githubusercontent.com/31394858/31058921-41b19b80-a6ca-11e7-9bde-180a8263d823.png)
+
+
+**Login Page:**
+
+This page is only necessary if we decide login is required to use the site.
+![loginpage](https://user-images.githubusercontent.com/8882910/31061317-f0e64916-a6ed-11e7-872b-9b036f5a3c61.png)
+
+**Home Page:**
+The home page where a logged in user will land and the main page for the search bar.
+![homepage](https://user-images.githubusercontent.com/8882910/31061318-f29b0bd4-a6ed-11e7-9bce-da9e273c470b.png)
