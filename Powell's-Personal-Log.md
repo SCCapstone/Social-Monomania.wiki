@@ -1,3 +1,6 @@
+##October 1st##
+I updated pages for the detailed design.
+
 ## September 24th ##
 Added info to the rough design page in the wiki. Added my design picture.
 
