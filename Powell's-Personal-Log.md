@@ -1,4 +1,4 @@
-##October 1st##
+## October 1st ##
 I updated pages for the detailed design.
 
 ## September 24th ##
