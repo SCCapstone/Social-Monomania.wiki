@@ -16,3 +16,6 @@ Helpful links:
 **Twitter**: http://adilmoujahid.com/posts/2014/07/twitter-analytics/
 
 **Instagram**: https://www.instagram.com/developer/endpoints/
+
+### October 8th, 2017
+Began to review Django and began a beginner project using the platform.
