@@ -1,4 +1,9 @@
+**Oct. 8th**
+
+Had second team meeting with Professor Vidal. Team has confirmed another meeting with client. Need to better understand what client actually wants from this project and make sure they understand what we can realistically deliver. Discussed shortcomings of detailed designs. Continued my work on Django tutorial. About halfway through example code. 
+
 **Sept. 30th**
+
 Had another meeting with group. Met Powell for the first time. Decided on Djanga(Python) as base for our web app. Finished detailed design wire mockups. Came to conclusions that must direct client more in what he is asking because app is too similar to Excel and requires too much work currently. Downloaded and started playing around with Djanga framework.
 
 **Sept. 22th**
