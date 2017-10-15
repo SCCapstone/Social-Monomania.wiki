@@ -1,4 +1,4 @@
-1) Home Page
+1)Home Page
 - Main page to start search. Large easy to find search bar
 
 2)Navigation bar
@@ -8,7 +8,7 @@
 3)Facebook API integration
 - need to be able to pull public information from Facebook, parse into excel type data to be exported, keep fields as organized and standard as possible
 
-4) Twitter API integration
+4)Twitter API integration
 - need to be able to pull public information from Twitter, parse into excel type data to be exported, keep fields as organized and standard as possible
 
 5)Reddit API integration
@@ -25,12 +25,12 @@
 - geo-location - > translate to zip
 - source
 
-9)sentiment analysis
+9)Sentiment analysis
 - free software package may lack credibility
 - API?, 
 - very important to client, willing to pay
 
-10) Line graph and Word cloud implementation
+10)Line graph and Word cloud implementation
 - visualizations of data over time
 
 
