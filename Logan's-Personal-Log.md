@@ -1,3 +1,6 @@
+## Oct. 15th, 2017 (Week 7)
+Met with Clients on Monday to better ascertain a firm grip of what could and could not reasonably be done; client has offered to pay for some services that he wants if the desired effects cannot be achieved with free software. Watched the Development Methodologies lectures and put together a list of functions for the app that should be the majority of what we need in a general form. Worked on (and roughly finished?) Django project tutorials, mainly on a lot of back-end testing and development sequences, as well as commands and syntax for python and HTML. The demo itself looks extremely terrible because the majority of the time was spent in Django and not CSS, HTML, or JavaScript to make it look pretty; this will most likely be implemented before Wednesday's demonstration, just for consistency.
+
 ## Oct. 8th, 2017 (Week 6)
 Met with Vidal and better familiarized myself with the requirements of the application; will be talking to the client on more reasonable conditions as well, since we're not a replacement for a company's product and shouldn't reflect as such. Meeting is scheduled for tomorrow at 10:10AM, at the Innovation Center. Also started to work with the Django framework and plan to watch the Development lectures and begin concrete functional requirements for the application as well.
 
