@@ -1,3 +1,7 @@
+**Oct. 15th**
+
+Met with client, was my first meeting, as class conflicted with first one. Worked to nail down exactly what was feasible within the realms of this project. Generated a list of requirements that met the clients standards with the team. Client mentioned being willing to pay for some features. Unsure of the viability of that. Client also wants a login page to limit user access. Unsure if that would go through us or the University. Worked to finish Django tutorial. Used Treehouse videos to work through the code. Unsure of starting point from here as client does not have hosting already set up so we will be working without access to server for awhile. 
+
 **Oct. 8th**
 
 Had second team meeting with Professor Vidal. Team has confirmed another meeting with client. Need to better understand what client actually wants from this project and make sure they understand what we can realistically deliver. Discussed shortcomings of detailed designs. Continued my work on Django tutorial. About halfway through example code. 
