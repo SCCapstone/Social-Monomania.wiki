@@ -19,3 +19,8 @@ Helpful links:
 
 ### October 8th, 2017
 Began to review Django and began a beginner project using the platform.
+
+### October 16th, 2017
+Link to personal repo: https://github.com/SCCapstone/m3-phileepae
+Met with the client on Oct 9th to get a more detailed view on how we want to approach the project.  We also used this time to get the client to work with us on a list of Requirements (milestone).
+Became more familiar with Django and started to review the database capabilities associated with it.  Created a simple project used to organize music albums the user can input using a python shell.  Will continue work on that this week.
