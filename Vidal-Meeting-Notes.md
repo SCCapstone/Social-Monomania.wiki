@@ -1,3 +1,14 @@
+### Oct 16, 2017
+Did not attend:
+- (dead battery) Philip Schmalfuss [@phileepae](http://github.com/phileepae)
+
+Check out [Google sentiment analysis API](https://cloud.google.com/natural-language/)
+
+Add "user accounts", and something "using drawing library" to proof of concept milestone. Otherwise good.
+
+For next meeting:
+- Look into deployment. 
+
 ### Oct 2, 2017
 
 Did not attend:
