@@ -1,3 +1,6 @@
+## October 9th ##
+There was a meeting with the client to determine requirements. Through lots of discussion we finalized requirements that will be posted later in the week.
+
 ## October 1st ##
 I updated pages for the detailed design.
 
