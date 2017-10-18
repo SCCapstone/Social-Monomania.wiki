@@ -1,3 +1,13 @@
+### Oct 18, 2017
+
+Proof Of Concept Milestone
+- [#20 Website displays properly](../issues/20)
+- [#19 Can pull data from Instagram](../issues/19)
+- [#18 Can pull data from Reddit](../issues/18)
+- [#17 Can pull data from Twitter](../issues/17)
+- [#16 Can pull data from Facebook](../issues/16)
+- [#15 Website is hosted properly](../issues/15)
+
 ### Oct 16, 2017
 Did not attend:
 - (dead battery) Philip Schmalfuss [@phileepae](http://github.com/phileepae)
