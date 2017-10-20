@@ -1,6 +1,9 @@
 ### Oct 18, 2017
 
 Proof Of Concept Milestone
+
+- [#26 Use jCanvas to display line graph](../issues/26)
+- [#25 User can login](../issues/25)
 - [#20 Website displays properly](../issues/20)
 - [#19 Can pull data from Instagram](../issues/19)
 - [#18 Can pull data from Reddit](../issues/18)
