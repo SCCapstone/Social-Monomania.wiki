@@ -50,6 +50,8 @@ Description: Analysis of the results pulled from the various social media APIs a
 * Login Page View
 * Search Bar View
   * Advanced Search Menu View
+* Contact Us View
+* About Us View
 
 
 # _**URL Space**_
