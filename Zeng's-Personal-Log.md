@@ -1,5 +1,5 @@
 ### Oct. 15th, 2017 (Week Senve)
-I am trying to build the website with my parts. 
+I am trying to build the website with my parts, also discussed the requirements with the clients and Professor.
 ### Oct. 8th, 2017 (Week Six)
 I started learning Django and start to build a website which able let people create accounts and share their post. 
 ### September,30,2017 (Week Four)
