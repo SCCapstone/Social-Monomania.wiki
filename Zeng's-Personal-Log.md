@@ -1,7 +1,7 @@
 ### September,30,2017 (Week Four)
-I finished my part Rough Design
+I finished my part Detail Desigh
 ### September,22nd, 2017 (Week Three)
-Nothing
+I finished my part of Rough Design
 ### September 15th, 2017 (Week Two)
 I have updated one of the persona
 ### September 8th, 2017 (Week One)
