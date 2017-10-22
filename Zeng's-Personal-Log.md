@@ -1,5 +1,5 @@
 ### September,30,2017 (Week Four)
-
+I finished my part Rough Design
 ### September,22nd, 2017 (Week Three)
 Nothing
 ### September 15th, 2017 (Week Two)
