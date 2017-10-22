@@ -1,12 +1,14 @@
 # _**Model**_
 
-##  Login/Admin - The page the user/admin sees when clicking the login button
+##  Login/Admin  
+Description: The page the user/admin sees when clicking the login button
   * user name: String
   * user password: String
     *   Admin login will use built-in Django admin page
   * HTML/CSS
 
-## Search Bar - The main focus and central functionality of the web app
+## Search Bar 
+Description: The main focus and central functionality of the web app
   * input data: String
      * input data uses Google Standard
   * Advanced search features: radio boxes from expandable menu
@@ -18,18 +20,21 @@
    * Links to the user currently logged in, and Graph and Sentiment Analysis model
    * Javascript
 
-## Line Graph - A line graph depicting the sentiment analysis of the search results
+## Line Graph
+Description: A line graph depicting the sentiment analysis of the search results
   * Body
     * Utilization of jCanvas on the page to graph datasets retrieved from the APIs
     * Links to user logged in, Search bar results
   * Json Django widget
 
-## Word Cloud - A cloud of words displaying usage of specific words based on their relative size
+## Word Cloud
+Description: A cloud of words displaying usage of specific words based on their relative size
   * results: String
   * Links to Sentiment Analysis
   * Json/Djangodget available?
 
-## Sentiment Analysis - Analysis of the results pulled from the various social media APIs and run through Google Analytics
+## Sentiment Analysis
+Description: Analysis of the results pulled from the various social media APIs and run through Google Analytics
   * Display
     * Pulls from Google analytics
     * Links to Search Bar and User
