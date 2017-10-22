@@ -1,3 +1,5 @@
+### Oct. 22th, 2017 (Week Eight)
+Now I am working with the chosen framework Django to roughly describes the big parts of our project.
 ### Oct. 15th, 2017 (Week Senve)
 I am trying to build the website with my parts, also discussed the requirements with the clients and Professor.
 ### Oct. 8th, 2017 (Week Six)
