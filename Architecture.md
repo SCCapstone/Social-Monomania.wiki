@@ -31,7 +31,7 @@ Description: A line graph depicting the sentiment analysis of the search results
 Description: A cloud of words displaying usage of specific words based on their relative size
   * results: String
   * Links to Sentiment Analysis
-  * Json/Djangodget available?
+  * Json/Django widget available?
 
 ## Sentiment Analysis
 Description: Analysis of the results pulled from the various social media APIs and run through Google Analytics
