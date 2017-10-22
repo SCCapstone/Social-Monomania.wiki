@@ -16,3 +16,4 @@
 * [Rough Drafts](https://github.com/SCCapstone/Social-Monomania/wiki/Rough-Designs)
 * [Detailed Designs](https://github.com/SCCapstone/Social-Monomania/wiki/Detailed-Designs)
 * [Requirements](https://github.com/SCCapstone/Social-Monomania/wiki/Requirements)
+* [Architecture](https://github.com/SCCapstone/Social-Monomania/wiki/Architecture)
