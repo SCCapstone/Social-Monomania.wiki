@@ -1,4 +1,4 @@
-# **Model**
+# _**Model**_
 
 ##  Login/Admin
   * user name: String
@@ -35,7 +35,7 @@
     * Links to Search Bar and User
 
 
-# **Views**
+# _**Views**_
 
 * Home Page HTML Design View (Header/Template View)
 * Sentiment Analysis View
@@ -47,7 +47,7 @@
   * Advanced Search Menu View
 
 
-# **URL Space**
+# _**URL Space**_
 
 * .../welcomepage
 * .../FAQ
