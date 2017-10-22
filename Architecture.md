@@ -1,40 +1,62 @@
-### Model
-Login/Admin
-  -user name: String
-  -user password: String
-    -Admin login will use built-in Django admin page
-  -HTML/CSS
+# **Model**
 
-Search Bar
-  -input data: String
-    -input data uses Google Standard
-  -Advanced search features: radio boxes from expandable menu
-    -Radio boxes to include:
-      -Geolocation
-      -Date/time filtering
-      -Source filtering
-  -Pulls from social media APIs
-  -Links to the user currently logged in, and Graph and Sentiment Analysis models
-  -Javascript
+##  Login/Admin
+  * user name: String
+  * user password: String
+    *   Admin login will use built-in Django admin page
+  * HTML/CSS
 
-Line Graph
-  -Body
-    -Utilization of jCanvas on the page to graph datasets retrieved from the APIs
-    -Links to user logged in, Search bar results
-  -Json Django widget
+## Search Bar
+  * input data: String
+     * input data uses Google Standard
+  * Advanced search features: radio boxes from expandable menu
+     * Radio boxes to include:
+       * Geolocation
+       * Date/time filtering
+       * Source filtering
+   * Pulls from social media APIs
+   * Links to the user currently logged in, and Graph and Sentiment Analysis model
+   * Javascript
 
-Word Cloud
-  -results: String
-  -Links to Sentiment Analysis
-  -Json/Django widget available?
+## Line Graph
+  * Body
+    * Utilization of jCanvas on the page to graph datasets retrieved from the APIs
+    * Links to user logged in, Search bar results
+  * Json Django widget
 
-Sentiment Analysis
-  -Display
-    -Pulls from Google analytics
-    -Links to Search Bar and User
+## Word Cloud
+  * results: String
+  * Links to Sentiment Analysis
+  * Json/Djangodget available?
 
-
-### Views
+## Sentiment Analysis
+  * Display
+    * Pulls from Google analytics
+    * Links to Search Bar and User
 
 
-### URL Space
+# **Views**
+
+* Home Page HTML Design View (Header/Template View)
+* Sentiment Analysis View
+* Line Graph View
+* Word Cloud View
+* FAQ View
+* Login Page View
+* Search Bar View
+  * Advanced Search Menu View
+
+
+# **URL Space**
+
+* .../welcomepage
+* .../FAQ
+* .../login
+* .../admin
+* .../aboutus
+* .../contactus
+* .../:username/home
+* .../:username/results
+* .../:username/FAQ
+* .../:username/aboutus
+* .../:username/contactus
