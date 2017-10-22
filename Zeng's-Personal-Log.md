@@ -1,3 +1,6 @@
+###
+### Oct. 8th, 2017 (Week Six)
+I started learning Django and start to build a website which able let people create accounts and share their post. 
 ### September,30,2017 (Week Four)
 I finished my part Detail Desigh
 ### September,22nd, 2017 (Week Three)
