@@ -1,3 +1,7 @@
+**Oct. 22nd**
+
+Had another meeting with Professor. Discussed hosting options and plans to move forward with the project. Presented project for Research Milestone. Started very limited work on HTMl base for website. Was not very active this week due to being out of town with very limited internet access. 
+
 **Oct. 15th**
 
 Met with client, was my first meeting, as class conflicted with first one. Worked to nail down exactly what was feasible within the realms of this project. Generated a list of requirements that met the clients standards with the team. Client mentioned being willing to pay for some features. Unsure of the viability of that. Client also wants a login page to limit user access. Unsure if that would go through us or the University. Worked to finish Django tutorial. Used Treehouse videos to work through the code. Unsure of starting point from here as client does not have hosting already set up so we will be working without access to server for awhile. 
