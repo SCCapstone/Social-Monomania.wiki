@@ -10,7 +10,7 @@ Since Django comes with a built-in resource for Web applications, and we will us
   1. Login page
   2. Logout page
   3. Sign up Page
-  4. Password reset page : the template will set a password reset email to the user, provided with the text of HTML of the resetting link. 
+  4. Password reset page : the template will set a password reset email to the user, provided with the text of HTML of the resetting link.
 
 After we installed and configured all the built in default resources in Django, and configured the URL routes. Then create a sample login template; I am gonna use Python for the topic. Furthermore, We can discuss to customizing the login page with our client. Therefore, Login page is gonna be done with Django in Python, with some HTML template associate.     
  
