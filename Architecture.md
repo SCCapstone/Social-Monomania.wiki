@@ -44,19 +44,20 @@ Description: A cloud of words displaying usage of specific words based on their 
 ## Sentiment Analysis
 Description: Analysis of the results pulled from the various social media APIs and run through Google Analytics
 
-    * Display
-    * Pulls from Google analytics
-    * Links to Search Bar and User
+  * Display
+  * Pulls from Google analytics
+  * Links to Search Bar and User
 
 Google Cloud Nature Language API has sentiment analysis, entity recognition, entity sentiment analysis and text annotations. We are gonna use the google technology for sentiment analysis.   
 
 A sentiment analysis is used to analyze a text string and classify it with the provide input string. Such as, you could analyze a input string post to determine whether it is positive or negative or sad, mad. Google has a Natural Language API application using Python code. In order to create a sentiment analysis, we need to complete blow requests:
 
-    1. Collect Data  : which is tweet entries
-    2. Classify Data : labeling the data, assign labels to example tweet,such as, "sad","mad","excited","Boring",etc...
-    3. Re-organize Data : we can able to use the Google Prediction API takes Classified data and format them as comma separated CVS files. 
-    4. Upload Data to  google cloud Storage : update our organized CVS file to google cloud Storage
-    5. Use google prediction API to make analysis of that data. 
+ 1. Collect Data  : which is tweet entries
+ 2. Classify Data : labeling the data, assign labels to example tweet,such as, "sad","mad","excited","Boring",etc...
+ 3. Re-organize Data : we can able to use the Google Prediction API takes Classified data and format them as comma
+separated CVS files. 
+ 4. Upload Data to  google cloud Storage : update our organized CVS file to google cloud Storage
+ 5. Use google prediction API to make analysis of that data. 
 
 
 # _**Views**_
