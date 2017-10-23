@@ -87,9 +87,8 @@ The unified dataset will merge irrelevant data like "likes", "happy reacts", "re
 * Login Page View
 * Reset Password View
 * Contact Us View (can use Body Text)
-* About Us View (can use Body Text)
-
-
+* About Us View (can use Body Text)  
+  
 # _**URL Space**_
 
 * .../welcome
