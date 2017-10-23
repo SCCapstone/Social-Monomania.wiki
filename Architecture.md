@@ -5,9 +5,12 @@ Description: The page the user/admin sees when clicking the login button
   * user name: String
   * user password: String
     *   Admin login will use built-in Django admin page
+  * user ID : int
+  * user e-mail : String
   * HTML/CSS
   * Login will be persistent utilizing certificates / cookies
     *These will expire after certain times, and will load dynamically on the page with a corresponding view. This is something most sites use for convenience and to not have to reload or create a page each time a different user logs in (i.e. amazon.com isn't amazon.com/######## for each different user logged in).
+  *User info will automatically be stored in separate database, to not mix the search data and the user's own credentials; fields will be as shown above, very simplistic*
 
 Since Django comes with a built-in resource for Web applications, and we will use Django to build the login page.
   1. Login page
@@ -70,9 +73,10 @@ Description: Organizes all of the retrieved data-sets from different social medi
 
 The unified dataset will merge irrelevant data like "likes", "happy reacts", "retweets", etc. into different counters of ints, since many of these reactions demonstrate relevance at a primal level and do not need to be separate entities for this project. Simply counting the number of interactions / views of posts gives enough information to suffice to demonstrate relevance; the rest of the common word associations will come from sentiment analysis to show how the *parts* of the important posts matter.
 
+*All models will be kept in Django's "Models" folder, and will store data in an off-set separate storage location that is TBD, but will most likely be a Google Cloud-based server*
 
 # _**Views**_
-
+Traditional Website / Application Navigations:
   * HTML Design View (Header/Template View)
     - Navigation Bar
     - Header w/ Logo
@@ -96,12 +100,12 @@ The unified dataset will merge irrelevant data like "likes", "happy reacts", "re
   * [.../login](https://camo.githubusercontent.com/7636051d0e3a8bbb70438ec1305ece2106a59c5b/687474703a2f2f6936382e74696e797069632e636f6d2f767174386f392e706e67)
   * [.../login/reset](https://camo.githubusercontent.com/e3c19885e796e2d9fdb9f771b70d6e25a3013585/687474703a2f2f6936372e74696e797069632e636f6d2f313637316a30352e706e67)
   * [.../login/create](https://camo.githubusercontent.com/bdb3033d7201a88171ac2942aa240555b4f7cf0d/687474703a2f2f6936372e74696e797069632e636f6d2f3239647870766d2e6a7067)
-  * [.../admin/login](https://tutorial.djangogirls.org/en/django_admin/images/login_page2.png)
-  * [.../admin/...](https://docs.djangoproject.com/en/1.11/_images/admin02.png)
+  * [.../admin/login]((https://user-images.githubusercontent.com/28924219/31870695-51257eec-b77d-11e7-84c2-6bbfe75ea4d6.png)
+  * [.../admin/...](https://user-images.githubusercontent.com/28924219/31870676-35754b46-b77d-11e7-93a5-7ce13b0f8bc3.png)
   * [.../aboutus](https://user-images.githubusercontent.com/13243943/30996103-290742a0-a48c-11e7-8ca7-66acf4cfbb13.png)
   * [.../contactus](https://user-images.githubusercontent.com/13243943/30995986-8385efb6-a48b-11e7-9fdc-6e3cb1dd3984.png)
   * [.../:username/home](https://user-images.githubusercontent.com/8882910/31061318-f29b0bd4-a6ed-11e7-9bce-da9e273c470b.png)
   * [.../:username/results](https://github.com/SCCapstone/Social-Monomania/raw/master/Results.png)
-  * [.../:username/account/...](https://www.webforefront.com/static/images/beginningdjango/Figure_10-4.png)
+  * [.../:username/account/...](https://user-images.githubusercontent.com/28924219/31870662-228dc85a-b77d-11e7-8f9f-f2c82a0f07c0.png)
   * .../:username/results/line_graph
   * .../:username/results/word_cloud
