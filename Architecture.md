@@ -9,7 +9,7 @@ Description: The page the user/admin sees when clicking the login button
   * user e-mail : String
   * HTML/CSS
   * Login will be persistent utilizing certificates / cookies
-    *These will expire after certain times, and will load dynamically on the page with a corresponding view. This is something most sites use for convenience and to not have to reload or create a page each time a different user logs in (i.e. amazon.com isn't amazon.com/######## for each different user logged in).
+    * These will expire after certain times, and will load dynamically on the page with a corresponding view. This is something most sites use for convenience and to not have to reload or create a page each time a different user logs in (i.e. amazon.com isn't amazon.com/######## for each different user logged in).
   *User info will automatically be stored in separate database, to not mix the search data and the user's own credentials; fields will be as shown above, very simplistic*
 
 Since Django comes with a built-in resource for Web applications, and we will use Django to build the login page.
