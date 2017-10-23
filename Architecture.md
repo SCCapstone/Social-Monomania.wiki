@@ -68,6 +68,7 @@ separated CVS files.
 * Word Cloud View
 * FAQ View
 * Login Page View
+* Reset Password View
 * Search Bar View
   * Advanced Search Menu View
 * Contact Us View
