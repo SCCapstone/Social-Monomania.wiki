@@ -1,3 +1,9 @@
+## October 22nd ##
+Started work on Facebook API integration and getting a working prototype of Django running. Personal issues continue to take a majority of my time. In addition, fall break was this week. 
+
+## October 16th ##
+Requirements posted. Helped finalize the requirement details surrounding the framework and API's. For personal issues was less free to work this week.
+
 ## October 9th ##
 There was a meeting with the client to determine requirements. Through lots of discussion we finalized requirements that will be posted later in the week.
 
