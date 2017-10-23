@@ -6,7 +6,8 @@ Description: The page the user/admin sees when clicking the login button
   * user password: String
     *   Admin login will use built-in Django admin page
   * HTML/CSS
-  * Login will be persistent utilizing certificates / cookies; these will expire after certain times, and will load dynamically on the page with a corresponding view. This is something most sites use for convenience and to not have to reload or create a page each time a different user logs in (i.e. amazon.com isn't amazon.com/######## for each different user logged in).
+  * Login will be persistent utilizing certificates / cookies
+    *These will expire after certain times, and will load dynamically on the page with a corresponding view. This is something most sites use for convenience and to not have to reload or create a page each time a different user logs in (i.e. amazon.com isn't amazon.com/######## for each different user logged in).
 
 Since Django comes with a built-in resource for Web applications, and we will use Django to build the login page.
   1. Login page
@@ -72,29 +73,33 @@ The unified dataset will merge irrelevant data like "likes", "happy reacts", "re
 
 # _**Views**_
 
-* Home Page HTML Design View (Header/Template View)
-* Sentiment Analysis View
-* Line Graph View
-* Word Cloud View
-* FAQ View
-* Login Page View
-* Reset Password View
+* HTML Design View (Header/Template View)
+  * Navigation Bar
+  * Header w/ Logo
+  * Login / Account
+  * Body <div> Text (changes per page, but can be re-used as a template; home will just display a welcome)
 * Search Bar View
   * Advanced Search Menu View
-* Contact Us View
-* About Us View
-
+* Sentiment Analysis / Results View
+* Line Graph View
+* Word Cloud View
+* FAQ View (can use Body Text)
+* Login Page View
+* Reset Password View
+* Contact Us View (can use Body Text)
+* About Us View (can use Body Text)
 
 # _**URL Space**_
 
-* .../welcomepage
+* .../welcome
 * .../FAQ
 * .../login
-* .../admin
+* .../login/reset
+* .../admin/...
 * .../aboutus
 * .../contactus
 * .../:username/home
 * .../:username/results
-* .../:username/FAQ
-* .../:username/aboutus
-* .../:username/contactus
+* .../:username/account/...
+* .../:username/results/line_graph
+* .../:username/results/word_cloud
