@@ -73,35 +73,32 @@ The unified dataset will merge irrelevant data like "likes", "happy reacts", "re
 
 # _**Views**_
 
-* HTML Design View (Header/Template View)
-  * Navigation Bar
-  * Header w/ Logo
-  * Login / Account
-  * Body <div> Text (changes per page, but can be re-used as a template; home will just display a welcome)
-* Search Bar View
-  * Advanced Search Menu View
-* Sentiment Analysis / Results View
-* Line Graph View
-* Word Cloud View
-* FAQ View (can use Body Text)
-* Login Page View
-* Reset Password View
-* Contact Us View (can use Body Text)
-* About Us View (can use Body Text)
-
-
+  * HTML Design View (Header/Template View)
+    - Navigation Bar
+    - Header w/ Logo
+    - Login / Account
+    - Body < div > Text (changes per page, but can be re-used as a template; home will just display a welcome)
+  * Search Bar View
+    - Advanced Search Menu View
+  * Sentiment Analysis / Results View
+  * Line Graph View
+  * Word Cloud View
+  * FAQ View (can use Body Text)
+  * Login Page View
+  * Reset Password View
+  * Contact Us View (can use Body Text)
+  * About Us View (can use Body Text)
 # _**URL Space**_
 
-
-* .../welcome
-* .../FAQ
-* .../login
-* .../login/reset
-* .../admin/...
-* .../aboutus
-* .../contactus
-* .../:username/home
-* .../:username/results
-* .../:username/account/...
-* .../:username/results/line_graph
-* .../:username/results/word_cloud
+  * .../welcome
+  * .../FAQ
+  * .../login
+  * .../login/reset
+  * .../admin/...
+  * .../aboutus
+  * .../contactus
+  * .../:username/home
+  * .../:username/results
+  * .../:username/account/...
+  * .../:username/results/line_graph
+  * .../:username/results/word_cloud
