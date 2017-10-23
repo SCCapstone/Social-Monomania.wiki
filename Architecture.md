@@ -100,7 +100,7 @@ Traditional Website / Application Navigations:
   * [.../login](https://camo.githubusercontent.com/7636051d0e3a8bbb70438ec1305ece2106a59c5b/687474703a2f2f6936382e74696e797069632e636f6d2f767174386f392e706e67)
   * [.../login/reset](https://camo.githubusercontent.com/e3c19885e796e2d9fdb9f771b70d6e25a3013585/687474703a2f2f6936372e74696e797069632e636f6d2f313637316a30352e706e67)
   * [.../login/create](https://camo.githubusercontent.com/bdb3033d7201a88171ac2942aa240555b4f7cf0d/687474703a2f2f6936372e74696e797069632e636f6d2f3239647870766d2e6a7067)
-  * [.../admin/login]((https://user-images.githubusercontent.com/28924219/31870695-51257eec-b77d-11e7-84c2-6bbfe75ea4d6.png)
+  * [.../admin/login](https://user-images.githubusercontent.com/28924219/31870695-51257eec-b77d-11e7-84c2-6bbfe75ea4d6.png)
   * [.../admin/...](https://user-images.githubusercontent.com/28924219/31870676-35754b46-b77d-11e7-93a5-7ce13b0f8bc3.png)
   * [.../aboutus](https://user-images.githubusercontent.com/13243943/30996103-290742a0-a48c-11e7-8ca7-66acf4cfbb13.png)
   * [.../contactus](https://user-images.githubusercontent.com/13243943/30995986-8385efb6-a48b-11e7-9fdc-6e3cb1dd3984.png)
