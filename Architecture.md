@@ -6,6 +6,8 @@ Description: The page the user/admin sees when clicking the login button
   * user password: String
     *   Admin login will use built-in Django admin page
   * HTML/CSS
+  * Login will be persistent utilizing certificates / cookies; these will expire after certain times, and will load dynamically on the page with a corresponding view. This is something most sites use for convenience and to not have to reload or create a page each time a different user logs in (i.e. amazon.com isn't amazon.com/######## for each different user logged in).
+
 Since Django comes with a built-in resource for Web applications, and we will use Django to build the login page.
   1. Login page
   2. Logout page
@@ -24,20 +26,20 @@ Description: The main focus and central functionality of the web app
        * Geolocation
        * Date/time filtering
        * Source filtering
-   * Pulls from social media APIs
-   * Links to the user currently logged in, and Graph and Sentiment Analysis model
+   * Pulls from social media APIs (will utilize each API model, and output to API Controller)
+   * Links to the user currently logged in, and Graph and Sentiment Analysis model (You can't search unless you're logged in; API controller data will filter to sentiment analysis and subsequent graph models)
    * Javascript
 
 ## Line Graph
 Description: A line graph depicting the sentiment analysis of the search results
   * Body
-    * Utilization of jCanvas on the page to graph datasets retrieved from the APIs
+    * Utilization of jCanvas on the page to graph datasets retrieved from the API Controller
     * Links to user logged in, Search bar results
   * Json Django widget
 
 ## Word Cloud
 Description: A cloud of words displaying usage of specific words based on their relative size
-  * results: String
+  * results: String (formatted as image as well)
   * Links to Sentiment Analysis
   * Json/Django widget available?
 
@@ -58,6 +60,14 @@ A sentiment analysis is used to analyze a text string and classify it with the p
 separated CVS files. 
  4. Upload Data to  google cloud Storage : update our organized CVS file to google cloud Storage
  5. Use google prediction API to make analysis of that data. 
+
+## API Controller
+Description: Organizes all of the retrieved data-sets from different social media queries into a unified data-set for more efficient usage and processing.
+  * input : API datasets (this can be a part of this model rather than separate them into 5 different ones)
+  * output : Unified dataset
+  * links to sentiment analysis, Line Graph, Word Cloud, and Search Bar (filters search criteria to APIs search functions)
+
+The unified dataset will merge irrelevant data like "likes", "happy reacts", "retweets", etc. into different counters of ints, since many of these reactions demonstrate relevance at a primal level and do not need to be separate entities for this project. Simply counting the number of interactions / views of posts gives enough information to suffice to demonstrate relevance; the rest of the common word associations will come from sentiment analysis to show how the *parts* of the important posts matter.
 
 
 # _**Views**_
