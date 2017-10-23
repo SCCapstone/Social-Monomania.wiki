@@ -102,6 +102,6 @@ The unified dataset will merge irrelevant data like "likes", "happy reacts", "re
   * [.../contactus](https://user-images.githubusercontent.com/13243943/30995986-8385efb6-a48b-11e7-9fdc-6e3cb1dd3984.png)
   * [.../:username/home](https://user-images.githubusercontent.com/8882910/31061318-f29b0bd4-a6ed-11e7-9bce-da9e273c470b.png)
   * [.../:username/results](https://github.com/SCCapstone/Social-Monomania/raw/master/Results.png)
-  * [.../:username/account/...](https://camo.githubusercontent.com/fb53387f74d592f17b54f17b2338f81128a6ee8d/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f3231333536362f323136313235382f66636566663437632d393463332d313165332d393261322d3165663362633463663362642e706e67)
+  * [.../:username/account/...](https://www.webforefront.com/static/images/beginningdjango/Figure_10-4.png)
   * .../:username/results/line_graph
   * .../:username/results/word_cloud
