@@ -4,7 +4,7 @@
 
 You need to start working on a shared repo.
 
-Looked into deployment.
+Looked into deployment, still have not deployed.
 
 New set of approved Proof Of Concept Milestone issues:
 
