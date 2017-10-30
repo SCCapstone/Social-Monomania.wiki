@@ -4,6 +4,8 @@
 
 You need to start working on a shared repo.
 
+Looked into deployment.
+
 New set of approved Proof Of Concept Milestone issues:
 
 - [#30 Standardized Search Functionality](../issues/30)
