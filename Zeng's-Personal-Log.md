@@ -1,3 +1,5 @@
+### Oct. 29th,2017 (Week Night)
+Working on the actually login page of Social-Monomania, and google sentiment analysis. And push and pull first git repository of the guessing number game. 
 ### Oct. 22th, 2017 (Week Eight)
 Now I am working with the chosen framework Django to roughly describes the big parts of our project.
 ### Oct. 15th, 2017 (Week Senve)
