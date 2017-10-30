@@ -1,3 +1,24 @@
+### Oct 30, 2017
+
+- Mallory Baskin [@malBaskin](http://github.com/malBaskin)
+
+You need to start working on a shared repo.
+
+New set of approved Proof Of Concept Milestone issues:
+
+- [#30 Standardized Search Functionality](../issues/30)
+- [#29 API Handler / Re-formatting](../issues/29)
+- [#27 Home Page HTML Design](../issues/27)
+- [#26 Line Graph Implementation](../issues/26)
+- [#25 Login Page / Administrative Tool Usage](../issues/25)
+- [#20 Website HTML / CSS Designs](../issues/20)
+- [#19 Instagram API Integration](../issues/19)
+- [#18 Reddit API Integration](../issues/18)
+- [#17 Twitter API Integration](../issues/17)
+- [#16 Facebook API Integration](../issues/16)
+- [#15 Webapp is Deployed](../issues/15)
+
+
 ### Oct 18, 2017
 
 Proof Of Concept Milestone
