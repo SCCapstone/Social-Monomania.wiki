@@ -1,3 +1,6 @@
+## Oct. 29th, 2017 (Week 9)
+Met as a group on Monday and discussed the Source Control milestone; had already previously watched the GitHub lectures from Week 1, and had already committed and done all of the necessary requirements. Researched deployment tactics and a checklist for Django deployment in particular: https://docs.djangoproject.com/en/1.11/howto/deployment/checklist/ . We're still looking for possible web-hosting services, and developing pieces of the application before assembling them together and testing.
+
 ## Oct. 22nd, 2017 (Week 8)
 Met with Vidal on Monday; established some architectural and program semantics, and talked about getting a dedicated deployment supervisor for when the application itself is finished. Presented Django project to TA on Wednesday as well. Worked on the Architecture Milestone and watched the corresponding lectures, of course. Not the busiest of weeks, but a lot of semantics information has been laid out to avoid problems that may arise in the future as a result of inconsistencies.
 
