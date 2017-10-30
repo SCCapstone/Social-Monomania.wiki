@@ -27,3 +27,6 @@ Became more familiar with Django and started to review the database capabilities
 
 ### October 22nd, 2017
 Continued work on Django Research Milestone project and presented it to the TA.  Drafted Architecture page for Architecture Milestone.  Began researching Django widgets we can potentially implement.  Watched Architecture lecture on website.
+
+### October 29th, 2017
+Worked through github videos for Source Control milestone.  Originally tried to connect via SSH from home to one of the linux machines on campus and ran into problems with SSH public key.  Ended up downloading the Github desktop client.  From the client I can clone the repo, commit, push, fetch, view all the changes, and do everything the Source Control milestone asked.  I found I might not be able to see some of the meta data, but using the Github desktop application is much easier than terminal commands.
