@@ -52,7 +52,7 @@ Refining the search pulls up additional search criteria, such as: date & time, s
 
 Previous Searches (up to 10) are saved in the "Saved Results" tab automatically; the oldest one is deleted automatically when a new one is formed, as logic dictates.
 
-![search_results](https://github.com/SCCapstone/Social-Monomania/blob/master/Results.png)
+![search_results](https://user-images.githubusercontent.com/28924219/32336183-021b949e-bfc5-11e7-9685-7d1dcefb1b3e.png)
 
 ## Graph Data:
 
@@ -62,4 +62,4 @@ Next you choose your dataset; this can be from multiple sources, and can be limi
 
 Finally, the "generate graph" button dynamically puts it on the right sidebar; from there, you can either export it (as a .png or EXCEL datasheet, there will be either an option in windows or just two buttons later on in development) or save the data for later in the saved results page.
 
-![graph_data](https://github.com/SCCapstone/Social-Monomania/blob/master/Graphs.png)
+![graph_data](https://user-images.githubusercontent.com/28924219/32336205-11832a32-bfc5-11e7-8378-68182508bd04.png)
