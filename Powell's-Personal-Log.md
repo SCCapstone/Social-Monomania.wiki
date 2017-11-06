@@ -1,3 +1,6 @@
+##Nov 5th##
+We rebased master to a working copy of a Django project. In addition I began implementing my Facebook API code into the base copy. 
+
 ## October 22nd ##
 Started work on Facebook API integration and getting a working prototype of Django running. Personal issues continue to take a majority of my time. In addition, fall break was this week. 
 
