@@ -1,4 +1,4 @@
-##Nov 5th##
+## November 5th ##
 We rebased master to a working copy of a Django project. In addition I began implementing my Facebook API code into the base copy. 
 
 ## October 22nd ##
