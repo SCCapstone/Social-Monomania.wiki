@@ -30,3 +30,6 @@ Continued work on Django Research Milestone project and presented it to the TA. 
 
 ### October 29th, 2017
 Worked through github videos for Source Control milestone.  Originally tried to connect via SSH from home to one of the linux machines on campus and ran into problems with SSH public key.  Ended up downloading the Github desktop client.  From the client I can clone the repo, commit, push, fetch, view all the changes, and do everything the Source Control milestone asked.  I found I might not be able to see some of the meta data, but using the Github desktop application is much easier than terminal commands.
+
+### November 5th, 2017
+Met with Dr. Vidal on Monday.  Discussed source control milestone with him, and decided on having at least 1 working, build-able Django platform-based code on github.  Group meeting set for November 6th was cancelled based on Mallory still being out of town and Powell being sick.
