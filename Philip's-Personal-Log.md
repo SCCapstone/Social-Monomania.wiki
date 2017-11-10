@@ -33,3 +33,6 @@ Worked through github videos for Source Control milestone.  Originally tried to 
 
 ### November 5th, 2017
 Met with Dr. Vidal on Monday.  Discussed source control milestone with him, and decided on having at least 1 working, build-able Django platform-based code on github.  Group meeting set for November 6th was cancelled based on Mallory still being out of town and Powell being sick.
+
+### November 10th, 2017
+Emailed clients updating them with what's expected of us to have completed by the end of this semester.  Working on cleaning up web logo.  Going to work on cleaning up the HTML/CSS tomorrow.
