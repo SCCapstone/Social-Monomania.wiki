@@ -1,5 +1,6 @@
 
 **Nov. 5th**
+
 Missed meeting due to recovery from the hospital. Started working on CSS for the main page. Finished the main template. 
 
 
