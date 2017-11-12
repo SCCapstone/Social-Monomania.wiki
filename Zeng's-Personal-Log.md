@@ -1,4 +1,5 @@
-### 
+### Nov. 5th, 2017 (Week Ten)
+Working to build the login page and account create page. 
 
 ### Oct. 29th,2017 (Week Night)
 Working on the actually login page of Social-Monomania, and google sentiment analysis. And push and pull first git repository of the guessing number game. 
