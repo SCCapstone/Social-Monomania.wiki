@@ -1,3 +1,9 @@
+
+
+
+** Oct. 29th**
+Nothing. Was in the hospital and unable to work on the project.
+
 **Oct. 22nd**
 
 Had another meeting with Professor. Discussed hosting options and plans to move forward with the project. Presented project for Research Milestone. Started very limited work on HTMl base for website. Was not very active this week due to being out of town with very limited internet access. 
