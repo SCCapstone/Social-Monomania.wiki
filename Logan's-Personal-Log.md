@@ -1,3 +1,6 @@
+## Nov. 12th, 2017 (Week 11)
+Setup Apache configurations with mod-wsgi and Django Frameworks, registered Host and NameSpace Domain services as well, and uploaded working Apache configs to GitHub. We will now work on essentially combining our pieces of code into a working Demo for 2 weeks, which is both exciting and scary!
+
 ## Nov. 5th, 2017 (Week 10)
 Met with Vidal on Monday and discussed project management usages for GitHub; cleaned up the "code" section and will update with functional, working Django / Python back-end files shortly (they became broken after the research milestone due to file hierarchy inconsistencies, so they're being repaired and re-imaged currently). Additionally, adding functionality for the .json graphing sets and testing using randomly generated sets following a specified format. Will be meeting tomorrow to assess progress of project and move forward from there, addressing issues in a timely manner.
 
