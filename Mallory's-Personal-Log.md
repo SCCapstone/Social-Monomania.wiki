@@ -1,4 +1,10 @@
 
+
+**Nov. 12th**
+
+Met with Vidal. Showed basic html site. Finished html for contact us page. Working on strange error where CSS only applies to home page now that site is running live. Attempting to help bring everything together for demo in 2 weeks. 
+
+
 **Nov. 5th**
 
 Missed meeting due to recovery from the hospital. Started working on CSS for the main page. Finished the main template. 
