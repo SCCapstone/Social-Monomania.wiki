@@ -1,3 +1,6 @@
+## Nov. 19th, 2017 (Week 12)
+Primary host domain did not actually support Python on free-tier, so I switched the host to Heroku. The site is now located at: https://socialmonomania.herokuapp.com . Full css and django integration were worked on this week, as well as complications resolved. Currently, everything on the site functions as intended, bar the login page which Charles is still developing. We will meet tomorrow, Monday the 20th, to discuss further integrations to the site as well as how we will merge existing code and test it. Currently, the host automatically retrieves any code updated to the master branch of the Git repository; I have also established a Dev branch to test functionality before implementing it, as to not break the hosted site. All that's basically left before the demo is the integration of features each person has individually been working on for the past month.
+
 ## Nov. 12th, 2017 (Week 11)
 Setup Apache configurations with mod-wsgi and Django Frameworks, registered Host and NameSpace Domain services as well, and uploaded working Apache configs to GitHub. We will now work on essentially combining our pieces of code into a working Demo for 2 weeks, which is both exciting and scary!
 
