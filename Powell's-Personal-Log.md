@@ -1,3 +1,9 @@
+## November 19th ##
+Finalized Facebook sniffer and started on Reddit sniffer.
+
+## November 12th ##
+Continued to make progress on Facebook sniffer implementation into the Django project.  
+
 ## November 5th ##
 We rebased master to a working copy of a Django project. In addition I began implementing my Facebook API code into the base copy. 
 
