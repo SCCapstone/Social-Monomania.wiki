@@ -2,7 +2,7 @@
 # Social Monomania
 
 * [Home](https://github.com/SCCapstone/Social-Monomania/wiki)
-* [About Us!]
+* [About Us!](https://github.com/SCCapstone/Social-Monomania/wiki/About-Us)
 * Personal Logs:
      * [Logan Heckle](https://github.com/SCCapstone/Social-Monomania/wiki/Logan's-Personal-Log)
      * [Mallory Baskin](https://github.com/SCCapstone/Social-Monomania/wiki/Mallory's-Personal-Log)
