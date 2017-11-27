@@ -1,3 +1,6 @@
+## November 27th ##
+Started implementing Reddit API code into existing code base. Standalone Reddit API tester working well. 
+
 ## November 19th ##
 Finalized Facebook sniffer and started on Reddit sniffer.
 
