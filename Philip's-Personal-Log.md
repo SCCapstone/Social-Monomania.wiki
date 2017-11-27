@@ -36,3 +36,9 @@ Met with Dr. Vidal on Monday.  Discussed source control milestone with him, and 
 
 ### November 10th, 2017
 Emailed clients updating them with what's expected of us to have completed by the end of this semester.  Working on cleaning up web logo.  Going to work on cleaning up the HTML/CSS tomorrow.
+
+### November 19th, 2017
+Edited a few CSS elements concerning the logo and secondary, smaller logo.  Began research on implementing Twitter API.
+
+### November 26th, 2017
+Researched more into implementing Twitter API if Facebook API is not going to be available in time for demo.  Not much time to work this week as I was out of town for the Thanksgiving Holiday from Wednesday-Sunday.
