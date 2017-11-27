@@ -1,3 +1,11 @@
+**Nov. 26th**
+
+Met with part of the team on Monday. Discussed design as well as final API integration. Worked on implementing the apperance changes that were discussed at meeting. Can now work on project locally again. Fixed small HTML errors. Waiting on login page to be committed. Still need to style that. 
+
+
+**Nov. 19th**
+
+Made some recommended changes to css for site. Worked on contact us page. Managed to get CSS to apply to all pages on live site now. 
 
 
 **Nov. 12th**
