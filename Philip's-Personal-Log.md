@@ -42,3 +42,6 @@ Edited a few CSS elements concerning the logo and secondary, smaller logo.  Bega
 
 ### November 26th, 2017
 Researched more into implementing Twitter API if Facebook API is not going to be available in time for demo.  Not much time to work this week as I was out of town for the Thanksgiving Holiday from Wednesday-Sunday.
+
+### December 3rd, 2017
+Updated contacts page - things updated included: Message box width to be uniform with email and subject; fixing and adding placeholder text with subject box, email box; updating the size of the text boxes to bring more cohesion to the page.  Everything appears to be working correctly besides the API, which the group is still working on.
