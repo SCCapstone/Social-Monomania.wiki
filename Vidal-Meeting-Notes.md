@@ -5,6 +5,7 @@ Demo: Looks good. It is deployed, I can login, no search results, graph appears 
 
 Still needs API integrations (facebook).
 
+Added [#60](../issues/60) 
 
 ### Nov 13, 2017
 Did not attend:
