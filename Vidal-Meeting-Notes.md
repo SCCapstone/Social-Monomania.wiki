@@ -1,3 +1,11 @@
+### Dec 4, 2017
+- Zeng Dong [@DarkHeromagic](http://github.com/DarkHeromagic)
+
+Demo: Looks good. It is deployed, I can login, no search results, graph appears (hardwired numbers).
+
+Still needs API integrations (facebook).
+
+
 ### Nov 13, 2017
 Did not attend:
 - Zeng Dong [@DarkHeromagic](http://github.com/DarkHeromagic)
