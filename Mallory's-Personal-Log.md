@@ -1,3 +1,9 @@
+
+**Dec. 3rd**
+
+Styled login page, fixing it to work with standard templates. Worked on finishing the email and Contact Us issues. Email is functional now. Submitted the peer review forms on my team and myself. Minor style sheet changes. 
+
+
 **Nov. 26th**
 
 Met with part of the team on Monday. Discussed design as well as final API integration. Worked on implementing the apperance changes that were discussed at meeting. Can now work on project locally again. Fixed small HTML errors. Waiting on login page to be committed. Still need to style that. 
