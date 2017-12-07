@@ -1,3 +1,7 @@
+### Dec 3rd,2017 (Week 14)
+Reading google sentiment analysis and prepare for next semester's let user authenticate through email  
+### Nov 26th,2017 (Week 13)
+Working the user authentications and debug code for login page. 
 ### Nov 19th,2017 (Week 12)
 Build,log out page, register page.
 
