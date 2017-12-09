@@ -45,3 +45,6 @@ Researched more into implementing Twitter API if Facebook API is not going to be
 
 ### December 3rd, 2017
 Closed issue concerning a Standardized Search Functionality - we don't have to rewrite search functions that are already implemented in each of the social media platforms we will be using.  The FAQ page now has information on how to properly search for information regarding each social media sites.  I also updated the contacts page - things updated included: Message box width to be uniform with email and subject; fixing and adding placeholder text with subject box, email box; updating the size of the text boxes to bring more cohesion to the page. Everything appears to be working correctly besides the API, which the group is still working on.
+
+### December 9th, 2017
+Final personal log update for Fall semester.  Demo'd project for Vidal and class on Thursday 2:45pm-5pm.
