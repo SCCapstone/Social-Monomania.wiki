@@ -1,3 +1,9 @@
+## Dec 10th ##
+This week was the demo week.  Had to abandon the Facebook python library in favor of using their http service because it was much more accurate.
+
+## Dec 3rd ## 
+Finally pushed code to repo and got it working on the deployed asset.  Had to refactor some things about the Facebook API, looking at ditching the python library completely.
+
 ## November 27th ##
 Started implementing Reddit API code into existing code base. Standalone Reddit API tester working well. 
 
