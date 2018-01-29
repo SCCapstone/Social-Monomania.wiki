@@ -1,3 +1,11 @@
+### Jan 29, 2018
+
+[testing](https://docs.djangoproject.com/en/2.0/topics/testing/)
+
+For next meeting:
+- testing milestone 
+- Add Beta Issues
+
 ### Dec 4, 2017
 - Zeng Dong [@DarkHeromagic](http://github.com/DarkHeromagic)
 
