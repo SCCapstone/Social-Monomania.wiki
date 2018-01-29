@@ -1,6 +1,6 @@
 ### Jan 29, 2018
 
-[testing](https://docs.djangoproject.com/en/2.0/topics/testing/)
+[testing docs](https://docs.djangoproject.com/en/2.0/topics/testing/)
 
 For next meeting:
 - testing milestone 
