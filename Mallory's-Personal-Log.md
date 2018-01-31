@@ -1,3 +1,16 @@
+**Jan. 21st - Jan. 31st**
+
+Met with Vidal. Have teammate meeting coming up. Read testing Django documentation.
+
+**Dec. 17th - Jan 20th**
+
+Winter Break. Helped schedule meetings with the team and Professor.
+
+
+**Dec. 10th**
+
+Prepared powerpoint and demonstration of our project for final review for this semester.
+
 
 **Dec. 3rd**
 
