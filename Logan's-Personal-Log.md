@@ -1,3 +1,9 @@
+## Jan 21st, 2018 - Jan 31st, 2018 (Week 21 & Week 22)
+Met with Vidal on Monday, and discussed the milestones for this semester; planning on meeting with other teammates to divide up work as well on Wednesday at 11:30ish at the Thomas Cooper Library. We will most likely have to each finish an API as well in 2 week burst periods, as the one initially planned for last semester was never completed. Our unit and behavioral testing frameworks, as well as a test of each, need to be completed and mostly implemented by this Sunday as well.
+
+## Dec 17th, 2017 - Jan 20th, 2018 (Winter Break / First Week of Classes; Weeks 16 - 20)
+Enjoyed my time off from school with my family and boyfriend; scheduled times for meetings with both Vidal and teammates. In about a week or so, we will have our first meeting on the 29th with Vidal as well and plan to discuss different implementations for Unit and Behavioral testing frameworks.
+
 ## Dec 10th, 2017 (Week 15, Final Week for Fall 2017)
 Worked on further defining page handling, such as "logout" displaying and other context-sensitive user information being loaded; forced user to login to be able to search, as per client's request as well. Demoed application in timeslot on Thursday, from 2:45pm - 5:00pm, as well. Going to close any resolved issues in a few minutes as well, and possibly work some more on context analysis over the break (in early January, just as a refresher back into the project so I don't forget things!) as well as API handling. Our next primary focus for next semester will start at Unit Testing, as well as finalizing all the API calls and data acquisition necessary to build the proper structures and graphs.
 
