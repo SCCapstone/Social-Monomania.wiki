@@ -1,3 +1,27 @@
+## Feb 4th ##
+First meeting with Dr. Vidal for CSCE 492.  Met with group as well to discuss new semester responsibilities.  Wrote a unit test for the milestone due this weekend.
+
+## Jan 28th ##
+CSCE 492 first meeting next week.
+
+## Jan 21st ##
+Classes started. CSCE 492 has not officially kicked off yet.
+
+## Jan 14th ##
+Class ended. Nothing.
+
+## Jan 7th ##
+Class ended. Nothing.
+
+## Dec 31st ##
+Class ended. Nothing.
+
+## Dec 24th ##
+Class ended. Nothing.
+
+## Dec 17th ##
+Class ended. Nothing.
+
 ## Dec 10th ##
 This week was the demo week.  Had to abandon the Facebook python library in favor of using their http service because it was much more accurate.
 
