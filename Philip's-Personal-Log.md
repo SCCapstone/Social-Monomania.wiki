@@ -48,3 +48,27 @@ Closed issue concerning a Standardized Search Functionality - we don't have to r
 
 ### December 9th, 2017
 Final personal log update for Fall semester.  Demo'd project for Vidal and class on Thursday 2:45pm-5pm.
+
+### December 16th, 2017
+Nothing
+
+### December 23rd, 2017
+Nothing
+
+### December 30th, 2017
+Nothing
+
+### January 6th, 2018
+Nothing
+
+### January 13th, 2018
+Nothing
+
+### January 20th, 2018
+Nothing
+
+### January 27th, 2018
+Nothing
+
+### February 2nd, 2018
+Met with Dr. Vidal and group for the first time this semester.  For the group meeting I made a sheet which detailed things we didn't quite finish from last semester, things needing to be done this semester, a list of goals for beta release, and a listing of milestones for reference.  During our meeting we discussed who could be assigned to each issue for this semester and discussed how to assign work.  I was assigned for the initial Behavioral Testing for the Testing Milestone.  I completed it using the Katalon Firefox addon, which is the updated version of Selenium IDE.
