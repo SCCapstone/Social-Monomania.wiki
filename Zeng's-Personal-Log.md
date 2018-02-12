@@ -1,3 +1,11 @@
+### 10th Feb 2018 (Week 23)
+Working on finalize user authentication and a customized page to manage the registered users.
+### 31st Jan 2018 (Week 22)
+First meeting with professor Vidal; having discussion of milestone and how to finish with the project
+### Dec 17th 2017 --- Jan 20th 2018
+Winter Break
+### Dec 10th, 2017(Week 15)
+Finals week and breaks
 ### Dec 3rd,2017 (Week 14)
 Reading google sentiment analysis and prepare for next semester's let user authenticate through email  
 ### Nov 26th,2017 (Week 13)
