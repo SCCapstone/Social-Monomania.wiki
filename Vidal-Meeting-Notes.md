@@ -1,3 +1,17 @@
+### Feb 12, 2018
+
+Beta features approved:
+
+- [#74 Data Export](../issues/74)
+- [#34 Results Listings](../issues/34)
+- [#31 Advanced Search Functionality](../issues/31)
+- [#29 API Handler / Re-formatting](../issues/29)
+- [#18 Reddit API Integration](../issues/18)
+- [#17 Twitter API Integration](../issues/17)
+
+For next meeting:
+- demo
+
 ### Jan 29, 2018
 
 [testing docs](https://docs.djangoproject.com/en/2.0/topics/testing/)
