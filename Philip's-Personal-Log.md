@@ -72,3 +72,6 @@ Nothing
 
 ### February 2nd, 2018
 Met with Dr. Vidal and group for the first time this semester.  For the group meeting I made a sheet which detailed things we didn't quite finish from last semester, things needing to be done this semester, a list of goals for beta release, and a listing of milestones for reference.  During our meeting we discussed who could be assigned to each issue for this semester and discussed how to assign work.  I was assigned for the initial Behavioral Testing for the Testing Milestone.  I completed it using the Katalon Firefox addon, which is the updated version of Selenium IDE.
+
+### February 11, 2018
+Group did not meet this week due to people being sick/out of town.  I performed Powell's unit testing with successful results.  Had to 'pip install praw' in order for it to work.  Praw stands for Python Reddit API Wrapper and is necessary for testing the API.
