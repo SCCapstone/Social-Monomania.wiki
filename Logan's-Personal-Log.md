@@ -1,3 +1,9 @@
+## Feb 11th, 2018 - Feb 17th, 2018 (Week 24)
+Catching up on some work I've missed from multiple classes last week; met with Vidal on Monday as well to discuss further revisions for the upcoming beta as well as assigned more issues and e-mailed client to schedule a meeting regarding feedback.
+
+## Feb 1st, 2018 - Feb 10th, 2018 (Week 23)
+Had the flu, was pretty inactive as a result of being stuck in a bed with a fever for a week.
+
 ## Jan 21st, 2018 - Jan 31st, 2018 (Week 21 & Week 22)
 Met with Vidal on Monday, and discussed the milestones for this semester; planning on meeting with other teammates to divide up work as well on Wednesday at 11:30ish at the Thomas Cooper Library. We will most likely have to each finish an API as well in 2 week burst periods, as the one initially planned for last semester was never completed. Our unit and behavioral testing frameworks, as well as a test of each, need to be completed and mostly implemented by this Sunday as well.
 
