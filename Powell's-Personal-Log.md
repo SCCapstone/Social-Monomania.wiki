@@ -1,3 +1,9 @@
+## Feb 18th ##
+Met with Dr. Vidal to verify test.  Solidified beta requirements.  Couldn't make group meeting this week.  Continued work for twitter API.
+
+## Feb 11th ##
+Met with group.  Continued to work on other API's.
+
 ## Feb 4th ##
 First meeting with Dr. Vidal for CSCE 492.  Met with group as well to discuss new semester responsibilities.  Wrote a unit test for the milestone due this weekend.
 
