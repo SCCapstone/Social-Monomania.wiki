@@ -1,3 +1,11 @@
+**Feb 11th - Feb 17th**
+
+Had team meeting with Phillip and Charles. Figured out Reddit API work around, however need API to function. Assigned jobs to Phillip, Charles, and Powell. Attempted to schedule meeting with client. Updated site to include results page (currently without any results, just returns search terms). Added bogus buttons for eventual advanced search features.
+
+**Feb 1st - Feb 10th**
+
+Ran unit tests. Learned to use Reddit API through command line. Had team meeting
+
 **Jan. 21st - Jan. 31st**
 
 Met with Vidal. Have teammate meeting coming up. Read testing Django documentation.
