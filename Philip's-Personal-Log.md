@@ -75,3 +75,6 @@ Met with Dr. Vidal and group for the first time this semester.  For the group me
 
 ### February 11, 2018
 Group did not meet this week due to people being sick/out of town.  I performed Powell's unit testing with successful results.  Had to 'pip install praw' in order for it to work.  Praw stands for Python Reddit API Wrapper and is necessary for testing the API.
+
+### February 18, 2018
+Emailed Brian and Linda Mihalik (clients) to update them about the progress of the project and what is due for beta testing.  Set a time to meet with Linda (Brian is out of town) and will meet with her on Thursday, Feb 22
