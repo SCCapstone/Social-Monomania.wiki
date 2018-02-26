@@ -1,3 +1,19 @@
+### Feb 26, 2018
+Did not attend:
+- Mallory Baskin [@malBaskin](http://github.com/malBaskin)
+
+Showed app to client, client has feedback, see [#77](../issues/77)
+
+Show beta to client, again, get feedback. Add Issue.
+
+Demo:
+- search page, no results yet
+
+Good progress.
+
+For next meeting:
+- demo (beta)
+
 ### Feb 12, 2018
 
 Beta features approved:
