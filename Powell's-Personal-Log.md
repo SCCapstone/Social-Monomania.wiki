@@ -1,3 +1,6 @@
+## Feb 25th ##
+Twitter API written and pushed to repo. Both APIs finalized for demo. Started unit test for Twitter API.
+
 ## Feb 18th ##
 Met with Dr. Vidal to verify test.  Solidified beta requirements.  Couldn't make group meeting this week.  Continued work for twitter API.
 
