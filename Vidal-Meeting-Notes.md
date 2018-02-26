@@ -4,7 +4,9 @@ Did not attend:
 
 Showed app to client, client has feedback, see [#77](../issues/77)
 
-Show beta to client, again, get feedback. Add Issue.
+Show beta to client, again, get feedback. Add Issue, similar to #77 above.
+
+Working on geo-fencing queries for RC1.
 
 Demo:
 - search page, no results yet
