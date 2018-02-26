@@ -78,3 +78,6 @@ Group did not meet this week due to people being sick/out of town.  I performed 
 
 ### February 18, 2018
 Emailed Brian and Linda Mihalik (clients) to update them about the progress of the project and what is due for beta testing.  Set a time to meet with Linda (Brian is out of town) and will meet with her on Thursday, Feb 22
+
+### February 25, 2018
+Met with Linda via phone call (she was sick, could not meet in-person).  She gave us ideas for layout changes and implementation.  I have been researching and trying to implement a handler for Twitter/Reddit.  Trying to implement via script using ajax, still working on it.  Added About Us information to homepage.
