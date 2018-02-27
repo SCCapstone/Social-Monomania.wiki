@@ -1,3 +1,6 @@
+**Feb 18th - Feb 24th**
+Showed app to client and got feedback. Started working on implementing feedback. Changed navigation as per client suggestion. Made results page return search term for future use with APIs. 
+
 **Feb 11th - Feb 17th**
 
 Had team meeting with Phillip and Charles. Figured out Reddit API work around, however need API to function. Assigned jobs to Phillip, Charles, and Powell. Attempted to schedule meeting with client. Updated site to include results page (currently without any results, just returns search terms). Added bogus buttons for eventual advanced search features.
