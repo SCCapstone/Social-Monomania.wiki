@@ -1,4 +1,5 @@
 **Feb 18th - Feb 24th**
+
 Showed app to client and got feedback. Started working on implementing feedback. Changed navigation as per client suggestion. Made results page return search term for future use with APIs. 
 
 **Feb 11th - Feb 17th**
