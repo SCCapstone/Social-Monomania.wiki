@@ -1,3 +1,6 @@
+## Feb 18th, 2018 - Feb 24th, 2018 (Week 25)
+Had a conference call with client, whom gave us feedback that was valuable for adhering to what they want and to improve the quality and usability of the application; next week will be the final week of Beta feature implementations, as well as various bug fixes, visual changes (to adhere to feedback), and more. Afterwards, another meeting will be established with the client to get feedback on the beta.
+
 ## Feb 11th, 2018 - Feb 17th, 2018 (Week 24)
 Catching up on some work I've missed from multiple classes last week; met with Vidal on Monday as well to discuss further revisions for the upcoming beta as well as assigned more issues and e-mailed client to schedule a meeting regarding feedback.
 
