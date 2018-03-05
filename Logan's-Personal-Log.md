@@ -1,3 +1,6 @@
+## Feb 25th, 2018 - Mar 3rd, 2018 (Week 26)
+Met on Wednesday and further discussed and divided additional last-minute visual changes as well as client-specific feedback implementations. Data manipulation, display, and concurrency seem to be the most pressing issues at the present moment, and will most likely need slightly more time than the beta allows to be *fully* implemented. They will, however, be present for future client meetings as well as other requirements the client proposed.
+
 ## Feb 18th, 2018 - Feb 24th, 2018 (Week 25)
 Had a conference call with client, whom gave us feedback that was valuable for adhering to what they want and to improve the quality and usability of the application; next week will be the final week of Beta feature implementations, as well as various bug fixes, visual changes (to adhere to feedback), and more. Afterwards, another meeting will be established with the client to get feedback on the beta.
 
