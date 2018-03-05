@@ -1,3 +1,7 @@
+### 24th Feb 2018 (Week 25)
+More discussion on Data display and results format, and trying to meet all the requirements of the clients asked. 
+### 18th Feb 2018 (Week 24)
+We Had a conference call with client, and She gives us more details of the style of the website. Then we had a group discussion of the usability of the application, more about result display. 
 ### 10th Feb 2018 (Week 23)
 Working on finalize user authentication and a customized page to manage the registered users.
 ### 31st Jan 2018 (Week 22)
