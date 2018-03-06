@@ -1,3 +1,9 @@
+
+**Feb 25th - March 3rd**
+
+Met on Wednesday with the group. Made further changes to the layout as per client specifications. Created separate advanced search page with multiple API specific options that need to be linked to the backend. 
+
+
 **Feb 18th - Feb 24th**
 
 Showed app to client and got feedback. Started working on implementing feedback. Changed navigation as per client suggestion. Made results page return search term for future use with APIs. 
