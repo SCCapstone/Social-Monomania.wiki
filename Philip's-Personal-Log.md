@@ -81,3 +81,9 @@ Emailed Brian and Linda Mihalik (clients) to update them about the progress of t
 
 ### February 25, 2018
 Met with Linda via phone call (she was sick, could not meet in-person).  She gave us ideas for layout changes and implementation.  I have been researching and trying to implement a handler for Twitter/Reddit.  Trying to implement via script using ajax, still working on it.  Added About Us information to homepage.
+
+### March 4, 2018
+Worked on implementing handler
+
+### March 11, 2018
+Met with Linda and Brian to discuss Beta release and demonstrate what we have so far. Met with TA to show him how to perform unit and behavioral testing. He signed the group off for Milestone 12 based off our meeting. Continue to work on implementing handler
