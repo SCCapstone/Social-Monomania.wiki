@@ -87,3 +87,6 @@ Worked on implementing handler
 
 ### March 11, 2018
 Met with Linda and Brian to discuss Beta release and demonstrate what we have so far. Met with TA to show him how to perform unit and behavioral testing. He signed the group off for Milestone 12 based off our meeting. Continue to work on implementing handler
+
+### March 18, 2018
+Spring break
