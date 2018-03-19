@@ -1,3 +1,12 @@
+## Mar 18th ##
+Spring Break.
+
+## Mar 11th ##
+Meeting with client. Got feedback on ideas and started to implement feedback. Blocking on Handler.
+
+## Mar 4th ##
+Meeting with Vidal.  Finalized Beta release goals.
+
 ## Feb 25th ##
 Twitter API written and pushed to repo. Both APIs finalized for demo. Started unit test for Twitter API.
 
