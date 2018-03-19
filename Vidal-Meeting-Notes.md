@@ -4,7 +4,7 @@ Did not attend:
 
 Move all Beta features to RC1. 
 
-Got feedback from client [#77](../issues/77). Client has too many needs. RC1 features below are enough for this class, but discuss with clients. 
+Got feedback from client [#77](../issues/77). Client has too many needs. RC1 features below are enough for this class, but discuss with client. 
 
 Approved RC1 features (includes bonus feature):
 
