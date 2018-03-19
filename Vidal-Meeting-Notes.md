@@ -1,3 +1,29 @@
+### Mar 19, 2018
+Did not attend:
+- Logan Heckle [@Lheckle](http://github.com/Lheckle)
+
+Move all Beta features to RC1. 
+
+Got feedback from client [#77](../issues/77). Client has too many needs. RC1 features below are enough for this class, but discuss with clients. 
+
+Approved RC1 features (includes bonus feature):
+
+- [#74 Data Export](../issues/74)
+- [#72 Exportable excel spreadsheet](../issues/72)
+- [#71 Bonus Feature Implementation](../issues/71)
+- [#34 Results Listings](../issues/34)
+- [#33 Word Cloud Implementation](../issues/33)
+- [#32 Sentiment Analysis](../issues/32) ....
+- [#31 Advanced Search Functionality](../issues/31)
+- [#29 API Handler / Re-formatting](../issues/29)
+- [#19 Instagram API Integration](../issues/19)
+- [#18 Reddit API Integration](../issues/18)
+- [#17 Twitter API Integration](../issues/17)
+- [#16 Facebook API Integration](../issues/16)
+
+For next meeting:
+- Demo: Show how the user can do a search that works on twitter, facebook...
+
 ### Feb 26, 2018
 Did not attend:
 - Mallory Baskin [@malBaskin](http://github.com/malBaskin)
