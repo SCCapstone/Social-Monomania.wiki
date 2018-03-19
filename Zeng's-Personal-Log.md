@@ -1,3 +1,7 @@
+### March 10th 2018 （Week 27)
+Spring break, wait for handler and keep updates. 
+### March 3rd 2018 (week 26)
+we are trying to get the handler finish up and then upload everything to our master branch as well as the our Beta
 ### 24th Feb 2018 (Week 25)
 More discussion on Data display and results format, and trying to meet all the requirements of the clients asked. 
 ### 18th Feb 2018 (Week 24)
