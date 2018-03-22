@@ -1,3 +1,9 @@
+## Mar 18th, 2018 - Mar 24th, 2018 (Week 29)
+Meeting with client next week to further discuss and detail more strict limitations for our application, since the current ones may not be feasible; also, missed Vidal meeting due to illness. I have personally e-mailed him numerous times regarding these situations, but have not had an individualized response back.
+
+## Mar 11th, 2018 - Mar 17th, 2018 (Week 28)
+Spring Break! :D
+
 ## Mar 4th, 2018 - Mar 10th, 2018 (Week 27)
 Beta is still slightly delayed past predicted time, as well as unit and behavioral tests seemingly failing; will troubleshoot and resolve all of these issues most likely this weekend as well as during the break next week, since I'll be staying in Columbia for work-related as well as personal reasons. Will resolve any dependencies on Heroku host as well as closing any issues have been open for longer than 2 weeks (this includes personal logs; I will directly contact group members via SMS and let them know this before closing the issue).
 
