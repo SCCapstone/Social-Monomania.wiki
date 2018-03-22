@@ -1,3 +1,11 @@
+**March 11th - March 17th**
+
+Spring Break. Still waiting on working data handler for API. 
+
+
+**March 4th - March 10th**
+
+Beta is behind. Hold up on data handler. Met with client again and were able to demo a working API, however no integration with front end.
 
 **Feb 25th - March 3rd**
 
