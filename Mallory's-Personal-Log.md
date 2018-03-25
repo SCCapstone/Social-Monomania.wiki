@@ -1,3 +1,7 @@
+
+**March 18th - March 24th**
+Still waiting on working data handler. Data handler has been reassigned to another team member. Did some minor reformating of style to website. Client meeting set up for Monday. 
+
 **March 11th - March 17th**
 
 Spring Break. Still waiting on working data handler for API. 
