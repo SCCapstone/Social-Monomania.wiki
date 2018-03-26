@@ -90,3 +90,6 @@ Met with Linda and Brian to discuss Beta release and demonstrate what we have so
 
 ### March 18, 2018
 Spring break
+
+### March 25, 2018
+Worked on implementing handler. Didn’t have success. Powell uploaded his code Sunday night and it is returning API results 
