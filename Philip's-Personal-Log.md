@@ -95,4 +95,4 @@ Spring break
 Worked on implementing handler. Didn’t have success. Powell uploaded his code Sunday night and it is returning API results 
 
 ### April 1, 2018
-Implemented export button to download an xml file. Currently this downloads a blank file - still needs to be populated with search result data. Completed the current Behavior Testing tests except the one regarding changing account info, as that code is on our repo but has not been implemented. Worked on visual display of search result data. Will be meeting with the client next week one more time before initial release. 
+Powell implemented the handler, so we now have search results (yay!). I Implemented export button to download an xml file. Currently this downloads a blank file - still needs to be populated with search result data. Completed the current Behavior Testing tests except the one regarding changing account info, as that code is on our repo but has not been implemented. Worked on visual display of search result data. Will be meeting with the client next week one more time before initial release. 
