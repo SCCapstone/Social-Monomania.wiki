@@ -1,3 +1,12 @@
+### Apr 2, 2018
+
+Can do a search over reddit, twitter. Results appear.
+
+Working on export.
+
+For next meeting:
+- Demo
+
 ### Mar 19, 2018
 Did not attend:
 - Logan Heckle [@Lheckle](http://github.com/Lheckle)
