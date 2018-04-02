@@ -1,3 +1,9 @@
+### March 30th 2018 (week 30)
+Working on Instagram API.
+### March 24th 2018 (Week 29)
+Meet with the client and discuss the basic functionality of the website
+### March 17th 2018 (Week 28)
+Spring break
 ### March 10th 2018 （Week 27)
 Spring break, wait for handler and keep updates. 
 ### March 3rd 2018 (week 26)
