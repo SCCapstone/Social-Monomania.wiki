@@ -1,3 +1,6 @@
+## Mar 25th, 2018 - Mar 31st, 2018 (Week 30)
+Met with client and demoed results with details; will continue to be working on further implementations up until RC1, which includes Word Cloud and Instagram integration, among other things. This week, I also correctly modified the existing tests and created issues for additional tests (as per testing milestone dictates) as well as fixed an e-mail authentication error that had occurred.
+
 ## Mar 18th, 2018 - Mar 24th, 2018 (Week 29)
 Meeting with client next week to further discuss and detail more strict limitations for our application, since the current ones may not be feasible; also, missed Vidal meeting due to illness. I have personally e-mailed him numerous times regarding these situations, but have not had an individualized response back.
 
