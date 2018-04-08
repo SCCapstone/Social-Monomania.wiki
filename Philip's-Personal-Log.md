@@ -96,3 +96,8 @@ Worked on implementing handler. Didn’t have success. Powell uploaded his code 
 
 ### April 1, 2018
 Powell implemented the handler, so we now have search results (yay!). I Implemented export button to download an xml file. Currently this downloads a blank file - still needs to be populated with search result data. Completed the current Behavior Testing tests except the one regarding changing account info, as that code is on our repo but has not been implemented. Worked on visual display of search result data. Will be meeting with the client next week one more time before initial release. 
+
+### April 8, 2018
+Met with the client this week.  During the meeting, we discussed plans after the class concluded and what would become of the project.  Client requested a roadmap to be able to continue the project with if we don't get everything they want implemented.  Also documentation on how to change things like API Keys if necessary.
+Met with the group this week and we had a coding session.  I implemented the export button to populate the spreadsheet with data, Powell assisted with Twitter and general formatting.  The export button is working successfully now.  During client meeting we had asked if they wanted any more fields from the Twitter data - they will email us with the list they want.
+Working on implementing remainder issues next week before RC1.
