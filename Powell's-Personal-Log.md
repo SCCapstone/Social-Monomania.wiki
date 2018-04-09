@@ -1,3 +1,6 @@
+## April 8th ##
+Met with client.  Bugfixed API's and results page.
+
 ## April 1st ##
 Completed handler and updated views and results so that the page actually displays information. Met with client and demo'd the new page that will show the info.
 
