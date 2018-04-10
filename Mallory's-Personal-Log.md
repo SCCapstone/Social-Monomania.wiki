@@ -1,5 +1,20 @@
 
+
+**April 8th - April 14th**
+
+Implemented and updated validation script for advanced search page. Made submenus inaccessable without main menu item checked to prevent errors. 
+
+**April 1st - April 7th**
+
+Were able to demo a working results and search page to the client. Running into snags trying to make results page do dynamic columns. Fixed and updated validation script for main search page. Minor CSS changes. 
+
+
+**March 25th - March 31st**
+
+Met with client and demoed results that arent linked to page yet. Finally have data handler working. Started work on styling the results to be more usable. 
+
 **March 18th - March 24th**
+
 Still waiting on working data handler. Data handler has been reassigned to another team member. Did some minor reformating of style to website. Client meeting set up for Monday. 
 
 **March 11th - March 17th**
