@@ -1,3 +1,6 @@
+## Apr 1st, 2018 - Apr 7th, 2018 (Week 31)
+Continued with integration services; pseudo word-cloud as well as majority of behavioral tests have been implemented by Phillip, and the rest of us are resolving other issues as they arise as well.
+
 ## Mar 25th, 2018 - Mar 31st, 2018 (Week 30)
 Met with client and demoed results with details; will continue to be working on further implementations up until RC1, which includes Word Cloud and Instagram integration, among other things. This week, I also correctly modified the existing tests and created issues for additional tests (as per testing milestone dictates) as well as fixed an e-mail authentication error that had occurred.
 
