@@ -101,3 +101,11 @@ Powell implemented the handler, so we now have search results (yay!). I Implemen
 Met with the client this week.  During the meeting, we discussed plans after the class concluded and what would become of the project.  Client requested a roadmap to be able to continue the project with if we don't get everything they want implemented.  Also documentation on how to change things like API Keys if necessary.
 Met with the group this week and we had a coding session.  I implemented the export button to populate the spreadsheet with data, Powell assisted with Twitter and general formatting.  The export button is working successfully now.  During client meeting we had asked if they wanted any more fields from the Twitter data - they will email us with the list they want.
 Working on implementing remainder issues next week before RC1.
+
+### April 13, 2018
+1. Implemented word cloud (bonus feature)
+2. Revised logo on site to display only reddit, twitter, facebook, and instagram.  Might have to go back and remove FB and Instagram considering we probably won't be implementing their APIs
+3. Updated twitter results object with user name, retweets, favorite count, and image
+4. Update export spreadsheet with new twitter fields: mentions link(s), media link(s)
+5. Resolved twitter error catching issue
+6. Met with group on Wednesday to delegate assigning team members to remaining RC1 issues.
