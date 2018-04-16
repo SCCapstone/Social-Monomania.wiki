@@ -1,3 +1,5 @@
+### April 13th 2018 (week 32)
+New Schedule of old Instagram API deprecation issued on April 5, 2018. Due to the deprecation of Instagram public content, there we are unable to deploy Instagram key word search through API. Because we are can non legally access to Instagram public content database. Instagram updated their API to Graph API, it is not fully migrate from the old API to old API. Public content API is no longer open to public to insure bots' accounts are deleted from Instagram. I will updated my codes to utilities of Instagram old APIs.  
 ### April 6th 2018 (Week 31)
 Finishing up with Instagram API
 ### March 30th 2018 (week 30)
