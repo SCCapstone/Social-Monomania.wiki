@@ -1,3 +1,10 @@
+### Apr 16, 2018
+Did not attend:
+- Zeng Dong [@DarkHeromagic](http://github.com/DarkHeromagic)
+
+Demo:
+- works
+
 ### Apr 2, 2018
 
 Can do a search over reddit, twitter. Results appear.
