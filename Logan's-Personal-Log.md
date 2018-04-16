@@ -1,3 +1,6 @@
+## Apr 8th, 2018 - Apr 14th, 2018 (Week 32)
+Resolved a bunch of bugs that arose; unfortunately, we also had to deprecate our Facebook and Instagram APIs due to Cambridge Analytica scandal policies. Since social media platforms are now being more careful with to whom they release information, we need to be cautious with both Twitter and Reddit as well.
+
 ## Apr 1st, 2018 - Apr 7th, 2018 (Week 31)
 Continued with integration services; pseudo word-cloud as well as majority of behavioral tests have been implemented by Phillip, and the rest of us are resolving other issues as they arise as well.
 
