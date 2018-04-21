@@ -109,3 +109,6 @@ Working on implementing remainder issues next week before RC1.
 4. Update export spreadsheet with new twitter fields: mentions link(s), media link(s)
 5. Resolved twitter error catching issue
 6. Met with group on Wednesday to delegate assigning team members to remaining RC1 issues.
+
+### April 21, 2018
+Updated exportable spreadsheet with about 50 more twitter fields.  Made video for website/video milestone.  Did some minor cleanup on our dev site.  Met with group on Wednesday
