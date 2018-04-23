@@ -1,4 +1,7 @@
 
+**April 15th - April 21st**
+
+Working on fixing bugs as pointed out by QA testers. Major redesign of search page. Created new template for this page. Worked on highlighting text that is searched, still work in progress. Have final meeting scheduled with client next week.
 
 **April 8th - April 14th**
 
