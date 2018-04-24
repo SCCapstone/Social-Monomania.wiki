@@ -1,3 +1,10 @@
+### April 20th 27th (week 34)
+
+Uploading screenshots to the image stocks. 
+
+![](http://i66.tinypic.com/2unwmc5.png)
+![](http://i67.tinypic.com/2ai0r6g.png)
+![](http://i63.tinypic.com/2cxjced.png)
 ### April 20th 2018 (week 33)
 Doing Quality Assurance to other group on Github. Delivered with screenshots of confusions and errors on their issue list. 
 
