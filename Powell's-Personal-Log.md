@@ -1,3 +1,9 @@
+## April 22nd ##
+Did bug fixes and QA'd assigned project. Will continue to bugfix as more are assigned by Vidal and QA team.
+
+## April 15th##
+Met with Vidal to show progress. Confirmed next steps for demo ready project. 
+
 ## April 8th ##
 Met with client.  Bugfixed API's and results page.
 
