@@ -1,3 +1,6 @@
+## Apr 15th, 2018 - Apr 21st, 2018 (Week 33)
+Demoed new revisions to client again, as well as resolving QA and last minute issues before finalized 1.0 Release as well; everyone has been assigned their last issues on GitHub, and they should be resolved by the latest on Monday.
+
 ## Apr 8th, 2018 - Apr 14th, 2018 (Week 32)
 Resolved a bunch of bugs that arose; unfortunately, we also had to deprecate our Facebook and Instagram APIs due to Cambridge Analytica scandal policies. Since social media platforms are now being more careful with to whom they release information, we need to be cautious with both Twitter and Reddit as well.
 
