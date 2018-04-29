@@ -1,5 +1,5 @@
 ## April 29th ##
-Continued to fix bugs that our team found during QA. Also continued to make sure features the client requested be priority at last client meetup were implemented.  Polishing up project for final deadline on the 30th and presentation on the 1st.
+Continued to fix bugs that our team found during QA. Also continued to make sure features the client requested be priority at last client meetup were implemented.  Polishing up project for final deadline on the 30th and presentation on the 1st. Finished last unit tests.
 
 ## April 22nd ##
 Did bug fixes and QA'd assigned project. Will continue to bugfix as more are assigned by Vidal and QA team.
