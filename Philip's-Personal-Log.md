@@ -112,3 +112,6 @@ Working on implementing remainder issues next week before RC1.
 
 ### April 21, 2018
 Updated exportable spreadsheet with about 50 more twitter fields.  Made video for website/video milestone.  Did some minor cleanup on our dev site.  Met with group on Wednesday
+
+### April 29, 2018
+Completed the export Twitter fields.  Made the blueprint for documentation and did the work instructions for sentiment analysis.
