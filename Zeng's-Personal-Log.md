@@ -1,3 +1,5 @@
+### April 27 to May 1st 2018
+We make some improvements on the login system and user can able to input more information. They also can able to change their password after login. I was able to set up the Django 2. built in email reset password link system. But I cannot use the Django.auth.views import password_reset, password_reset_done, password_reset_complete to implement the user authentication for sending email links to change password. But it works fine when I test them locally. I also tried to design a new user authentication system by define new class in views.py under online. However, I was able to compete it in time. Therefore, we decide that the user have to contact us directly if they lost the password.
 ### April 20th 27th (week 34)
 
 Uploading screenshots to the image stocks. 
