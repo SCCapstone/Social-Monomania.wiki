@@ -1,4 +1,8 @@
 
+**April 22nd - April 28th**
+
+Major last-minute pushes by the whole team in preparation for final. Styled new login page. Helped with documentation. Fixed highlighting of search terms. 
+
 **April 15th - April 21st**
 
 Working on fixing bugs as pointed out by QA testers. Major redesign of search page. Created new template for this page. Worked on highlighting text that is searched, still work in progress. Have final meeting scheduled with client next week.
