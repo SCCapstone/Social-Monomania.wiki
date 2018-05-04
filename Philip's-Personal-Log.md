@@ -115,3 +115,6 @@ Updated exportable spreadsheet with about 50 more twitter fields.  Made video fo
 
 ### April 29, 2018
 Completed the export Twitter fields.  Made the blueprint for documentation and did the work instructions for sentiment analysis.
+
+### March 3, 2018
+Presented. Done with class. 
